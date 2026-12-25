@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAKTU — Jadwal Sholat Indonesia 2027</title>
+<meta name="description" content="Jadwal sholat resmi Kemenag 2027 untuk 514 kota/kabupaten se-Indonesia. Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#212445; --amber:#FFA802; --sky:#00A9FF; --pink:#FF73A5;
+  --pale:#E7ECF0; --white:#FDFEFD; --track:#D3DBE1;
+  --max:1224px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Archivo',system-ui,sans-serif;background:var(--pale);color:var(--navy);
+  -webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase}
+.eyebrow::before{content:"";width:28px;height:8px;border-radius:99px;background:currentColor}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--pale)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:24px;letter-spacing:-.02em;text-decoration:none}
+.logo-mark{position:relative;width:34px;height:20px}
+.logo-mark::before{content:"";position:absolute;inset:0;background:var(--amber);border-radius:99px 99px 0 0}
+.logo-mark::after{content:"";position:absolute;right:-6px;bottom:0;width:12px;height:12px;border-radius:50%;background:var(--navy)}
+nav{display:flex;gap:28px;align-items:center}
+nav a{font-size:15px;font-weight:700;text-decoration:none;border-bottom:3px solid var(--navy);padding-bottom:2px}
+.cta{background:var(--navy);color:var(--white);border:0;border-radius:99px;padding:12px 24px;
+  font:700 15px 'Archivo',sans-serif;cursor:pointer}
+@media(max-width:760px){nav a{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:var(--white);overflow:hidden}
+.hero-in{padding:72px 0 84px;position:relative}
+.hero-tiles{position:absolute;right:-40px;top:40px;display:grid;grid-template-columns:repeat(3,110px);gap:0;opacity:.95}
+.tile{width:110px;height:110px}
+.tile.q-amber{background:var(--amber);border-radius:0 0 0 110px}
+.tile.c-sky{background:var(--sky);border-radius:50%}
+.tile.s-pink{background:var(--pink);border-radius:110px 110px 0 0}
+.tile.c-amber{background:var(--amber);border-radius:50%}
+.tile.q-sky{background:var(--sky);border-radius:0 110px 0 0}
+.tile.s-white{background:var(--white);border-radius:0 0 110px 110px}
+@media(max-width:900px){.hero-tiles{display:none}}
+.hero .eyebrow{color:var(--amber)}
+.hero h1{font-size:clamp(64px,11vw,168px);font-weight:900;line-height:.92;letter-spacing:-.03em;
+  text-transform:uppercase;margin:18px 0 6px}
+.hero h1 .layer{display:block;color:var(--pink);text-shadow:.045em .045em 0 var(--sky)}
+.next-line{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:baseline;margin-top:26px}
+.next-name{font-size:clamp(34px,5vw,56px);font-weight:800}
+.next-time{font-size:clamp(34px,5vw,56px);font-weight:900;color:var(--amber);font-variant-numeric:tabular-nums}
+.countdown{font-size:20px;font-weight:700;color:var(--white)}
+.countdown b{color:var(--sky);font-variant-numeric:tabular-nums}
+.hero-meta{margin-top:14px;font-size:17px;font-weight:500;opacity:.85;max-width:560px}
+.bars{margin-top:44px;display:grid;gap:10px;max-width:520px}
+.bar{height:14px;border-radius:99px;background:var(--white)}
+.bar:nth-child(2){width:72%;background:var(--amber)}
+.bar:nth-child(3){width:48%;background:var(--pink)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(46px)}}
+@media(prefers-reduced-motion:no-preference){
+  .bar{animation:slide 2.6s ease-in-out infinite alternate}
+  .bar:nth-child(2){animation-direction:alternate-reverse}
+}
+
+/* picker */
+.picker{background:var(--amber);padding:64px 0 72px}
+.picker h2,.section h2{font-size:clamp(42px,6.5vw,88px);font-weight:900;line-height:.98;
+  letter-spacing:-.025em;text-transform:uppercase}
+.split{display:flex;justify-content:space-between;gap:40px;align-items:end;flex-wrap:wrap}
+.split p{max-width:360px;font-size:18px;font-weight:500}
+.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;margin-top:40px}
+@media(max-width:860px){.controls{grid-template-columns:1fr}}
+.field label{display:block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.field select,.field input{width:100%;padding:16px 20px;border:0;border-radius:99px;background:var(--white);
+  color:var(--navy);font:700 17px 'Archivo',sans-serif;appearance:none}
+.field select:focus,.field input:focus{outline:3px solid var(--navy);outline-offset:2px}
+.date-field input{border-radius:99px}
+.loc-label{margin-top:26px;font-size:clamp(26px,4vw,44px);font-weight:900;letter-spacing:-.02em}
+.loc-label span{color:var(--white);-webkit-text-stroke:1.5px var(--navy)}
+
+/* today pills */
+.section{padding:96px 0}
+.pills{display:grid;gap:14px;margin-top:48px}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:var(--navy);color:var(--white);border-radius:99px;padding:22px 34px;
+  transition:transform .25s ease}
+.pill .p-name{font-size:clamp(24px,3.4vw,40px);font-weight:800}
+.pill .p-note{font-size:14px;font-weight:600;opacity:.75}
+.pill .p-time{font-size:clamp(24px,3.4vw,40px);font-weight:900;font-variant-numeric:tabular-nums}
+.pill.next{background:var(--sky);color:var(--navy);transform:scale(1.015)}
+.pill.passed{opacity:.45}
+.pill .badge{background:var(--amber);color:var(--navy);border-radius:99px;padding:5px 14px;
+  font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.day-progress{margin-top:34px}
+.day-progress .track{height:18px;border-radius:99px;background:var(--track);overflow:hidden}
+.day-progress .fill{height:100%;width:0;background:var(--pink);border-radius:99px;transition:width .6s ease}
+.day-progress .cap{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-top:10px}
+
+/* statement */
+.statement{background:var(--navy);color:var(--white);padding:110px 0;overflow:hidden}
+.statement .mega{font-size:clamp(72px,14vw,220px);font-weight:900;line-height:.9;letter-spacing:-.03em;text-transform:uppercase}
+.statement .mega span{display:block}
+.statement .l1{color:var(--white)} .statement .l2{color:var(--amber)}
+.statement .l3{color:var(--sky)} .statement .l4{color:var(--pink)}
+.statement p{margin-top:34px;max-width:620px;font-size:20px;font-weight:500}
+
+/* month */
+.month{background:var(--pink);padding:96px 0}
+.month-controls{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.chip{border:0;border-radius:99px;padding:12px 22px;background:var(--white);color:var(--navy);
+  font:800 15px 'Archivo',sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--amber)}
+.table-card{background:var(--white);border-radius:48px;padding:14px;margin-top:30px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:760px}
+th{font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:16px 14px;
+  border-bottom:3px solid var(--navy)}
+td{padding:13px 14px;font-size:17px;font-weight:600;border-bottom:1px solid var(--track)}
+tr.today td{background:var(--amber);font-weight:800}
+tr:last-child td{border-bottom:0}
+
+/* stats + about */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:52px}
+@media(max-width:760px){.stats{grid-template-columns:1fr}}
+.stat{border-top:3px solid var(--navy);padding-top:20px}
+.stat .num{font-size:clamp(52px,7vw,84px);font-weight:900;letter-spacing:-.03em;line-height:1}
+.stat .cap{font-size:17px;font-weight:600;margin-top:8px;max-width:280px}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.card{background:var(--white);padding:36px 32px 42px;border-radius:0 0 120px 0}
+.card:nth-child(2){border-radius:120px 0 0 0}
+.card:nth-child(3){border-radius:0 120px 0 0}
+.card .shape{width:64px;height:64px;margin-bottom:24px}
+.card h3{font-size:30px;font-weight:800;letter-spacing:-.015em;margin-bottom:10px}
+.card p{font-size:17px;font-weight:500}
+
+/* faq */
+.faq{background:var(--amber);padding:96px 0}
+.faq-item{border-top:3px solid var(--navy)}
+.faq-item:last-child{border-bottom:3px solid var(--navy)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;
+  background:none;border:0;padding:26px 4px;font:700 24px 'Archivo',sans-serif;color:var(--navy);
+  cursor:pointer;text-align:left}
+.faq-q .plus{flex:none;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--amber);
+  display:grid;place-items:center;font-size:28px;font-weight:800;transition:transform .25s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 4px 28px;font-size:18px;font-weight:500;max-width:760px}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+footer{background:var(--navy);color:var(--white);padding:90px 0 0}
+footer .mega{font-size:clamp(56px,10vw,150px);font-weight:900;line-height:.92;letter-spacing:-.03em;text-transform:uppercase}
+footer .mega span{color:var(--amber)}
+.foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin:48px 0 64px;font-size:17px;font-weight:500}
+.foot-grid b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin-bottom:10px}
+.stripe{display:grid;grid-template-columns:repeat(4,1fr);height:26px}
+.stripe i:nth-child(1){background:var(--amber)} .stripe i:nth-child(2){background:var(--pink)}
+.stripe i:nth-child(3){background:var(--sky)} .stripe i:nth-child(4){background:var(--white)}
+.status{font-size:16px;font-weight:700;margin-top:18px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#"><span class="logo-mark" aria-hidden="true"></span>waktu</a>
+    <nav aria-label="Utama">
+      <a href="#hari-ini">Hari ini</a>
+      <a href="#sebulan">Sebulan</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#faq">FAQ</a>
+      <button class="cta" id="geoBtn" type="button">Lokasi saya</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-tiles" aria-hidden="true">
+        <div class="tile q-amber"></div><div class="tile c-sky"></div><div class="tile s-pink"></div>
+        <div class="tile c-amber"></div><div class="tile q-sky"></div><div class="tile s-white"></div>
+      </div>
+      <p class="eyebrow">Jadwal sholat resmi Kemenag · 2027</p>
+      <h1>Waktu<span class="layer">Sholat</span></h1>
+      <div class="next-line">
+        <span class="next-name" id="nextName">Memuat…</span>
+        <span class="next-time" id="nextTime">--:--</span>
+        <span class="countdown" id="countdown"></span>
+      </div>
+      <p class="hero-meta" id="heroMeta">514 kota/kabupaten, 38 provinsi, satu jadwal resmi.
+        Pilih lokasimu, sisanya biar waktu yang jalan.</p>
+      <div class="bars" aria-hidden="true"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+    </div>
+  </section>
+
+  <section class="picker" id="lokasi">
+    <div class="wrap">
+      <div class="split">
+        <h2>Pilih<br>lokasimu</h2>
+        <p>Semua 514 kota/kabupaten dari data resmi Bimas Islam Kemenag.
+           Pilihanmu tersimpan di browser ini.</p>
+      </div>
+      <div class="controls">
+        <div class="field">
+          <label for="provinceSel">Provinsi</label>
+          <select id="provinceSel"></select>
+        </div>
+        <div class="field">
+          <label for="citySel">Kota / Kabupaten</label>
+          <select id="citySel"></select>
+        </div>
+        <div class="field date-field">
+          <label for="dateInput">Tanggal (2027)</label>
+          <input type="date" id="dateInput" min="2027-01-01" max="2027-12-31">
+        </div>
+      </div>
+      <p class="loc-label" id="locLabel">—</p>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section" id="hari-ini">
+    <div class="wrap">
+      <div class="split">
+        <h2>Hari ini</h2>
+        <p id="todayCap">Delapan waktu dalam sehari, dari Imsak sampai Isya.
+           Yang berikutnya menyala biru.</p>
+      </div>
+      <div class="pills" id="pills"></div>
+      <div class="day-progress" aria-hidden="true">
+        <div class="track"><div class="fill" id="dayFill"></div></div>
+        <div class="cap"><span>00.00</span><span id="clock">--:--:--</span><span>24.00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap">
+      <p class="mega"><span class="l1">Lima</span><span class="l2">Waktu</span>
+      <span class="l3">Satu</span><span class="l4">Jadwal</span></p>
+      <p>Subuh, Dzuhur, Ashar, Maghrib, Isya — dihitung resmi oleh Sistem Informasi
+         Hisab Rukyat (SIHAT) Kementerian Agama, untuk setiap kota dan kabupaten di Indonesia.</p>
+    </div>
+  </section>
+
+  <section class="month" id="sebulan">
+    <div class="wrap">
+      <div class="split">
+        <h2>Sebulan<br>penuh</h2>
+        <p id="monthCap">Tabel lengkap satu bulan untuk lokasimu. Hari yang dipilih menyala kuning.</p>
+      </div>
+      <div class="month-controls" id="monthChips" role="group" aria-label="Pilih bulan"></div>
+      <div class="table-card">
+        <table>
+          <thead><tr>
+            <th>Tanggal</th><th>Imsak</th><th>Subuh</th><th>Terbit</th><th>Dhuha</th>
+            <th>Dzuhur</th><th>Ashar</th><th>Maghrib</th><th>Isya</th>
+          </tr></thead>
+          <tbody id="monthBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tentang">
+    <div class="wrap">
+      <div class="split">
+        <h2>Resmi,<br>bukan kira-kira</h2>
+        <p>Datanya bukan hasil hitungan aplikasi ini. Ini jadwal resmi negara,
+           dikumpulkan dan divalidasi apa adanya.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">514</div><p class="cap">kota/kabupaten, dari Aceh sampai Papua Barat Daya</p></div>
+        <div class="stat"><div class="num">187.610</div><p class="cap">record jadwal setahun penuh, tervalidasi tanpa celah</p></div>
+        <div class="stat"><div class="num">38</div><p class="cap">provinsi, tiga zona waktu: WIB, WITA, WIT</p></div>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="shape" style="background:var(--amber);border-radius:50%"></div>
+          <h3>Sumber resmi</h3>
+          <p>Bimas Islam, Ditjen Bimbingan Masyarakat Islam, Kementerian Agama RI —
+             sistem SIHAT yang sama dengan situs jadwal sholat pemerintah.</p>
+        </article>
+        <article class="card">
+          <div class="shape" style="background:var(--sky);border-radius:64px 64px 0 0"></div>
+          <h3>Ringan</h3>
+          <p>App ini cuma mengunduh jadwal kota yang kamu pilih, sekitar 68 KB.
+             Bukan 61 MB data se-Indonesia.</p>
+        </article>
+        <article class="card">
+          <div class="shape" style="background:var(--pink);border-radius:0 0 0 64px"></div>
+          <h3>Setahun penuh</h3>
+          <p>1 Januari sampai 31 Desember 2027, termasuk Imsak, Terbit, dan Dhuha
+             di samping lima waktu sholat.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="split"><h2>Tanya<br>jawab</h2><p>Yang sering ditanyakan, dijawab plain.</p></div>
+      <div style="margin-top:48px" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">Datanya dari mana?<span class="plus">+</span></button>
+          <p class="faq-a">Dari Bimas Islam Kementerian Agama RI (sistem SIHAT), sumber resmi
+            jadwal sholat pemerintah Indonesia. App ini hanya menampilkan ulang datanya.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Kenapa cuma tahun 2027?<span class="plus">+</span></button>
+          <p class="faq-a">Dataset yang dikumpulkan saat ini adalah tahun 2027 penuh untuk
+            514 lokasi. Tahun berikutnya tinggal menjalankan ulang pipeline pengumpulnya.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Zona waktunya bagaimana?<span class="plus">+</span></button>
+          <p class="faq-a">Mengikuti lokasi yang dipilih: WIB untuk Sumatra, Jawa, dan Kalimantan
+            Barat/Tengah; WITA untuk Bali, Nusa Tenggara, Kalimantan Selatan/Timur/Utara, dan
+            Sulawesi; WIT untuk Maluku dan Papua.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Bisa pakai lokasi otomatis?<span class="plus">+</span></button>
+          <p class="faq-a">Bisa, tombol “Lokasi saya” memakai GPS browser lalu mencocokkan
+            kota/kabupaten terdekat dari daftar resmi. Kalau gagal, pilih manual saja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="mega">Jangan<br><span>keberatan</span> waktu</p>
+    <div class="foot-grid">
+      <div><b>Sumber data</b>Bimas Islam Kemenag RI<br>Sistem Informasi Hisab Rukyat (SIHAT)</div>
+      <div><b>Cakupan</b>514 kota/kabupaten · 38 provinsi<br>1 Jan – 31 Des 2027</div>
+      <div><b>Waktu</b><span id="footClock">—</span><br><span id="footZone">WIB</span></div>
+    </div>
+  </div>
+  <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</footer>
+
+<script>
+"use strict";
+const PRAYERS = [
+  ["imsak","Imsak","Batas sahur"],["subuh","Subuh","Fajar"],["terbit","Terbit","Matahari terbit"],
+  ["dhuha","Dhuha","Pagi"],["dzuhur","Dzuhur","Tengah hari"],["ashar","Ashar","Sore"],
+  ["maghrib","Maghrib","Matahari terbenam"],["isya","Isya","Malam"]
+];
+const MAIN = ["subuh","dzuhur","ashar","maghrib","isya"];
+const MONTHS = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus",
+  "September","Oktober","November","Desember"];
+// province_id -> [zone label, UTC offset hours]
+const ZONES = {};
+["11","12","13","14","15","16","17","18","19","21","31","32","33","34","35","36","61","62"]
+  .forEach(id => ZONES[id] = ["WIB", 7]);
+["51","52","53","63","64","65","71","72","73","74","75","76"]
+  .forEach(id => ZONES[id] = ["WITA", 8]);
+["81","82","91","92","93","94","95","96"]
+  .forEach(id => ZONES[id] = ["WIT", 9]);
+
+const $ = id => document.getElementById(id);
+const state = { inventory: null, location: null, data: null, date: null, month: 1 };
+
+function clampDate(d) {
+  const min = "2027-01-01", max = "2027-12-31";
+  return d < min ? min : d > max ? max : d;
+}
+function todayISO() {
+  const n = new Date();
+  return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`;
+}
+function titleCase(s) {
+  return s.toLowerCase().replace(/\b\w/g, c => c.toUpperCase())
+    .replace(/\bDki\b/g,"DKI").replace(/\bDi\b/g,"DI");
+}
+function zoneOf(provinceId) { return ZONES[provinceId] || ["WIB", 7]; }
+// "Now" in the selected location's timezone, as minutes since midnight + date.
+function nowInZone(offsetHours) {
+  const utc = Date.now() + new Date().getTimezoneOffset() * 60000;
+  const local = new Date(utc + offsetHours * 3600000);
+  return {
+    date: `${local.getFullYear()}-${String(local.getMonth()+1).padStart(2,"0")}-${String(local.getDate()).padStart(2,"0")}`,
+    minutes: local.getHours() * 60 + local.getMinutes() + local.getSeconds() / 60,
+    clock: [local.getHours(), local.getMinutes(), local.getSeconds()]
+      .map(v => String(v).padStart(2,"0")).join(":")
+  };
+}
+function toMinutes(hhmm) {
+  if (!hhmm) return null;
+  const [h, m] = hhmm.split(":").map(Number);
+  return h * 60 + m;
+}
+
+async function loadInventory() {
+  const res = await fetch("data/locations.json");
+  if (!res.ok) throw new Error("locations.json " + res.status);
+  state.inventory = await res.json();
+  const sel = $("provinceSel");
+  sel.innerHTML = state.inventory.provinces.map(p =>
+    `<option value="${p.province_id}">${titleCase(p.province_name)}</option>`).join("");
+}
+function fillCities(provinceId, selectId) {
+  const prov = state.inventory.provinces.find(p => p.province_id === provinceId);
+  $("citySel").innerHTML = prov.locations.map(l =>
+    `<option value="${l.location_id}">${titleCase(l.location_name)}</option>`).join("");
+  if (selectId) $("citySel").value = selectId;
+}
+async function loadLocation(locationId) {
+  $("status").textContent = "Memuat jadwal…";
+  const res = await fetch(`data/per_location_2027/${locationId}.json`);
+  if (!res.ok) throw new Error(locationId + ".json " + res.status);
+  state.data = await res.json();
+  state.location = state.data;
+  localStorage.setItem("waktu-location", locationId);
+  $("status").textContent = "";
+  render();
+}
+function scheduleFor(date) {
+  return state.data.schedules.find(s => s.date === date) || null;
+}
+function render() {
+  if (!state.data) return;
+  const loc = state.location;
+  const [zoneLabel] = zoneOf(loc.province_id);
+  $("locLabel").innerHTML =
+    `${titleCase(loc.location_name)} <span>· ${titleCase(loc.province_name)} · ${zoneLabel}</span>`;
+  $("footZone").textContent = zoneLabel;
+  renderToday(); renderMonth(); tick();
+}
+function renderToday() {
+  const s = scheduleFor(state.date);
+  const zone = zoneOf(state.location.province_id);
+  const now = nowInZone(zone[1]);
+  const isToday = state.date === now.date;
+  const nextKey = isToday
+    ? MAIN.find(k => toMinutes(s[k]) > now.minutes) || null
+    : "subuh";
+  $("todayCap").textContent =
+    `${s.day_id}, ${Number(state.date.slice(8))} ${MONTHS[Number(state.date.slice(5,7))-1]} 2027 — ` +
+    `delapan waktu dalam sehari. Yang berikutnya menyala biru.`;
+  $("pills").innerHTML = PRAYERS.map(([key, name, note]) => {
+    const passed = isToday && toMinutes(s[key]) <= now.minutes;
+    const isNext = key === nextKey;
+    return `<div class="pill${isNext ? " next" : ""}${passed && !isNext ? " passed" : ""}">
+      <div><div class="p-name">${name}</div><div class="p-note">${note}</div></div>
+      ${isNext ? '<span class="badge">Berikutnya</span>' : ""}
+      <div class="p-time">${s[key] || "--:--"}</div></div>`;
+  }).join("");
+  // hero next prayer
+  if (nextKey) {
+    const label = PRAYERS.find(p => p[0] === nextKey)[1];
+    $("nextName").textContent = label;
+    $("nextTime").textContent = s[nextKey];
+  } else {
+    $("nextName").textContent = "Subuh besok";
+    const tomorrow = scheduleFor(nextDate(state.date));
+    $("nextTime").textContent = tomorrow ? tomorrow.subuh : "--:--";
+  }
+  $("heroMeta").textContent =
+    `${titleCase(state.location.location_name)}, ${titleCase(state.location.province_name)} (${zone[0]}). ` +
+    `514 kota/kabupaten, satu jadwal resmi Kemenag.`;
+}
+function nextDate(iso) {
+  const d = new Date(iso + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
+function renderMonth() {
+  $("monthChips").innerHTML = MONTHS.map((m, i) =>
+    `<button type="button" class="chip" data-month="${i+1}" aria-pressed="${state.month === i+1}">${m}</button>`
+  ).join("");
+  const rows = state.data.schedules.filter(
+    s => Number(s.date.slice(5, 7)) === state.month);
+  $("monthBody").innerHTML = rows.map(s =>
+    `<tr${s.date === state.date ? ' class="today"' : ""}>
+       <td>${s.day_id.slice(0,3)} ${Number(s.date.slice(8))}</td>
+       ${PRAYERS.map(([k]) => `<td>${s[k] || "—"}</td>`).join("")}</tr>`).join("");
+  $("monthCap").textContent =
+    `${MONTHS[state.month-1]} 2027 di ${titleCase(state.location.location_name)} — ` +
+    `${rows.length} hari, lengkap tanpa celah.`;
+}
+function tick() {
+  if (!state.data) return;
+  const zone = zoneOf(state.location.province_id);
+  const now = nowInZone(zone[1]);
+  $("clock").textContent = now.clock + " " + zone[0];
+  $("footClock").textContent = now.clock;
+  $("dayFill").style.width = (now.minutes / 1440 * 100).toFixed(2) + "%";
+  const s = scheduleFor(state.date);
+  if (state.date === now.date && s) {
+    const nextKey = MAIN.find(k => toMinutes(s[k]) > now.minutes);
+    let target, label;
+    if (nextKey) { target = toMinutes(s[nextKey]); label = PRAYERS.find(p => p[0] === nextKey)[1]; }
+    else {
+      const t = scheduleFor(nextDate(state.date));
+      target = 1440 + (t ? toMinutes(t.subuh) : 240); label = "Subuh besok";
+    }
+    const remain = Math.max(0, Math.round((target - now.minutes) * 60));
+    const h = Math.floor(remain / 3600), m = Math.floor(remain % 3600 / 60), sec = remain % 60;
+    $("countdown").innerHTML =
+      `menuju ${label} dalam <b>${h}j ${String(m).padStart(2,"0")}m ${String(sec).padStart(2,"0")}d</b>`;
+    if (sec === 0) renderToday();
+  } else {
+    $("countdown").textContent = state.date === now.date ? "" :
+      `menampilkan ${Number(state.date.slice(8))} ${MONTHS[Number(state.date.slice(5,7))-1]} 2027`;
+  }
+}
+
+async function init() {
+  state.date = clampDate(todayISO());
+  state.month = Number(state.date.slice(5, 7));
+  $("dateInput").value = state.date;
+  try {
+    await loadInventory();
+  } catch (e) {
+    $("status").textContent = "Data lokasi gagal dimuat. Jalankan lewat server lokal (bukan file://).";
+    return;
+  }
+  const saved = localStorage.getItem("waktu-location") || "3372"; // Kota Surakarta
+  let provinceId = "33";
+  for (const p of state.inventory.provinces)
+    if (p.locations.some(l => l.location_id === saved)) provinceId = p.province_id;
+  $("provinceSel").value = provinceId;
+  fillCities(provinceId, saved);
+  try { await loadLocation(saved); }
+  catch (e) { $("status").textContent = "Jadwal gagal dimuat: " + e.message; }
+
+  $("provinceSel").addEventListener("change", e => {
+    fillCities(e.target.value);
+    loadLocation($("citySel").value).catch(err => $("status").textContent = err.message);
+  });
+  $("citySel").addEventListener("change", e =>
+    loadLocation(e.target.value).catch(err => $("status").textContent = err.message));
+  $("dateInput").addEventListener("change", e => {
+    state.date = clampDate(e.target.value || state.date);
+    e.target.value = state.date;
+    state.month = Number(state.date.slice(5, 7));
+    render();
+  });
+  $("monthChips").addEventListener("click", e => {
+    const btn = e.target.closest("[data-month]");
+    if (!btn) return;
+    state.month = Number(btn.dataset.month);
+    renderMonth();
+  });
+  $("faqList").addEventListener("click", e => {
+    const q = e.target.closest(".faq-q");
+    if (q) q.parentElement.classList.toggle("open");
+  });
+  $("geoBtn").addEventListener("click", () => {
+    if (!navigator.geolocation) { $("status").textContent = "GPS tidak tersedia di browser ini."; return; }
+    $("status").textContent = "Mencari lokasimu…";
+    navigator.geolocation.getCurrentPosition(async pos => {
+      try {
+        const { latitude, longitude } = pos.coords;
+        const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=id`);
+        const j = await r.json();
+        const cityName = (j.city || j.locality || "").toUpperCase();
+        const clean = s => s.replace(/\b(KOTA|KABUPATEN|ADMINISTRASI)\b/g, "").trim();
+        for (const p of state.inventory.provinces) {
+          const hit = p.locations.find(l => clean(l.location_name) === clean(cityName));
+          if (hit) {
+            $("provinceSel").value = p.province_id;
+            fillCities(p.province_id, hit.location_id);
+            await loadLocation(hit.location_id);
+            $("status").textContent = "Lokasi terdeteksi: " + titleCase(hit.location_name);
+            document.getElementById("hari-ini").scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+        }
+        $("status").textContent = "Kotamu tidak ketemu otomatis, pilih manual ya.";
+      } catch (err) { $("status").textContent = "Gagal deteksi lokasi, pilih manual ya."; }
+    }, () => { $("status").textContent = "Izin lokasi ditolak, pilih manual ya."; },
+    { timeout: 10000 });
+  });
+  setInterval(tick, 1000);
+}
+init();
+</script>
+</body>
+</html>
