@@ -165,6 +165,46 @@ footer .mega span{color:var(--amber)}
 .stripe i:nth-child(1){background:var(--amber)} .stripe i:nth-child(2){background:var(--pink)}
 .stripe i:nth-child(3){background:var(--sky)} .stripe i:nth-child(4){background:var(--white)}
 .status{font-size:16px;font-weight:700;margin-top:18px}
+
+/* ===== dark mode ===== */
+:root{--navy:#0B3D2C;--amber:#E3B341;--sky:#2FBF8F;--pink:#E9DCC0;
+  --pale:#04150F;--white:#FFFDF4;--track:#173D2E}
+body{background:var(--pale);color:#F3EFE2}
+header{background:rgba(4,21,15,.92);backdrop-filter:blur(8px)}
+.logo{color:#F3EFE2} nav a{border-color:var(--amber);color:#F3EFE2}
+.cta{background:var(--amber);color:#04150F}
+.hero{background:#06231A;color:var(--white)}
+.picker{background:#0B3D2C;color:#F3EFE2}
+.field select,.field input{background:#06231A;color:#F3EFE2}
+.loc-label span{color:var(--amber);-webkit-text-stroke:0}
+.section{background:var(--pale)}
+.pill{background:#0B3D2C;color:#F3EFE2}
+.pill.next{background:var(--sky);color:#04150F}
+.statement{background:#03100B}
+.month{background:#0B3D2C;color:#F3EFE2}
+.chip{background:#06231A;color:#F3EFE2}
+.chip[aria-pressed="true"]{background:var(--amber);color:#04150F}
+.table-card{background:#06231A}
+th{border-color:var(--amber);color:var(--amber)}
+td{border-color:#173D2E;color:#F3EFE2}
+tr.today td{background:var(--amber);color:#04150F}
+.stat{border-color:var(--amber)}
+.card{background:#0B3D2C;color:#F3EFE2}
+.faq{background:#06231A;color:#F3EFE2}
+.faq-item{border-color:#1E5B44}
+.faq-item:last-child{border-color:#1E5B44}
+.faq-q{color:#F3EFE2}
+.faq-q .plus{background:var(--amber);color:#04150F}
+footer{background:#03100B}
+.ticker{background:var(--amber);color:#04150F;overflow:hidden;white-space:nowrap;
+  padding:14px 0;font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:18px}
+.ticker-track{display:inline-block;animation:ticker 22s linear infinite}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.disc{width:74px;height:74px;border-radius:50%;flex:none;
+  background:conic-gradient(var(--amber) 0 25%,var(--sky) 25% 50%,var(--pink) 50% 75%,#0B3D2C 75% 100%);
+  animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ticker-track,.disc{animation:none}}
 </style>
 </head>
 <body>
@@ -201,6 +241,7 @@ footer .mega span{color:var(--amber)}
     </div>
   </section>
 
+  <div class="ticker" aria-hidden="true"><span class="ticker-track" id="tickerTrack"></span></div>
   <section class="picker" id="lokasi">
     <div class="wrap">
       <div class="split">
@@ -230,7 +271,7 @@ footer .mega span{color:var(--amber)}
   <section class="section" id="hari-ini">
     <div class="wrap">
       <div class="split">
-        <h2>Hari ini</h2>
+        <div style="display:flex;gap:22px;align-items:center"><div class="disc" aria-hidden="true"></div><h2>Hari ini</h2></div>
         <p id="todayCap">Delapan waktu dalam sehari, dari Imsak sampai Isya.
            Yang berikutnya menyala hijau emerald.</p>
       </div>
@@ -434,6 +475,7 @@ function render() {
     `${titleCase(loc.location_name)} <span>· ${titleCase(loc.province_name)} · ${zoneLabel}</span>`;
   $("footZone").textContent = zoneLabel;
   renderToday(); renderMonth(); tick();
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
 }
 function renderToday() {
   const s = scheduleFor(state.date);
@@ -590,35 +632,58 @@ async function init() {
   setInterval(tick, 1000);
 }
 function animate() {
+  const track = $("tickerTrack");
+  if (track) {
+    const items = "Imsak ✦ Subuh ✦ Terbit ✦ Dhuha ✦ Dzuhur ✦ Ashar ✦ Maghrib ✦ Isya ✦ ";
+    track.textContent = items.repeat(6);
+  }
   if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   gsap.registerPlugin(ScrollTrigger);
-  gsap.from(".hero h1", { y: 90, opacity: 0, duration: 1, ease: "power4.out" });
-  gsap.from(".hero .eyebrow, .next-line, .hero-meta", {
-    y: 34, opacity: 0, duration: .8, stagger: .12, delay: .25, ease: "power3.out" });
-  gsap.to(".hero-tiles .tile", { rotation: 90, duration: 2.4, stagger: .18,
-    ease: "power2.inOut", scrollTrigger: { trigger: ".hero", start: "top top",
-    end: "bottom top", scrub: 1 } });
-  gsap.utils.toArray(".split h2, .statement .mega span, .card, .stat").forEach(el => {
-    gsap.from(el, { y: 56, opacity: 0, duration: .9, ease: "power3.out",
+  // hero entrance
+  gsap.from(".hero h1", { y: 120, opacity: 0, duration: 1.1, ease: "power4.out" });
+  gsap.from(".hero h1 .layer", { x: -60, opacity: 0, duration: 1, delay: .3, ease: "power3.out" });
+  gsap.from(".hero .eyebrow, .next-line, .hero-meta, .bars", {
+    y: 40, opacity: 0, duration: .85, stagger: .13, delay: .35, ease: "power3.out" });
+  // hero tiles rotate + drift on scroll (Modulo-style)
+  gsap.to(".hero-tiles .tile", { rotation: 180, y: 60, ease: "none", stagger: .06,
+    scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
+  // headings reveal
+  gsap.utils.toArray(".split h2").forEach(el => {
+    gsap.from(el, { y: 80, opacity: 0, duration: 1, ease: "power4.out",
       scrollTrigger: { trigger: el, start: "top 88%" } });
   });
-  gsap.from(".pill", { x: -70, opacity: 0, duration: .7, stagger: .08, ease: "power3.out",
-    scrollTrigger: { trigger: "#pills", start: "top 85%" } });
-  gsap.utils.toArray(".statement .mega span").forEach((el, i) => {
-    gsap.to(el, { x: (i % 2 ? 1 : -1) * 26, ease: "none",
-      scrollTrigger: { trigger: ".statement", start: "top bottom",
-      end: "bottom top", scrub: 1 } });
+  // prayer pills grow in width as you scroll, like Modulo course pills
+  gsap.utils.toArray(".pill").forEach((el, i) => {
+    gsap.fromTo(el, { width: "52%", opacity: .35 }, { width: "100%", opacity: 1,
+      ease: "none", scrollTrigger: { trigger: el, start: "top 96%",
+      end: "top 62%", scrub: 1 } });
   });
+  // statement layers separate horizontally on scroll
+  gsap.utils.toArray(".statement .mega span").forEach((el, i) => {
+    gsap.fromTo(el, { x: (i % 2 ? -1 : 1) * 90 }, { x: (i % 2 ? 1 : -1) * 90,
+      ease: "none", scrollTrigger: { trigger: ".statement",
+      start: "top bottom", end: "bottom top", scrub: 1 } });
+  });
+  // cards + stats rise
+  gsap.utils.toArray(".card, .stat").forEach(el => {
+    gsap.from(el, { y: 70, opacity: 0, rotate: -1.5, duration: .9, ease: "power3.out",
+      scrollTrigger: { trigger: el, start: "top 90%" } });
+  });
+  // stat count-up
   document.querySelectorAll(".stat .num").forEach(el => {
     const target = Number(el.textContent.replace(/\./g, ""));
     const obj = { v: 0 };
-    gsap.to(obj, { v: target, duration: 1.6, ease: "power2.out",
-      scrollTrigger: { trigger: el, start: "top 90%" },
-      onUpdate: () => el.textContent =
-        Math.round(obj.v).toLocaleString("id-ID") });
+    gsap.to(obj, { v: target, duration: 1.8, ease: "power2.out",
+      scrollTrigger: { trigger: el, start: "top 92%" },
+      onUpdate: () => el.textContent = Math.round(obj.v).toLocaleString("id-ID") });
   });
+  // table card slides up
+  gsap.from(".table-card", { y: 90, opacity: 0, duration: 1, ease: "power3.out",
+    scrollTrigger: { trigger: ".table-card", start: "top 92%" } });
+  // faq rows stagger
+  gsap.from(".faq-item", { x: -60, opacity: 0, duration: .7, stagger: .1,
+    ease: "power3.out", scrollTrigger: { trigger: "#faqList", start: "top 88%" } });
 }
-
 init();
 window.addEventListener("load", animate);
 </script>
