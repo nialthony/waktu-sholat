@@ -1,0 +1,5150 @@
+{
+  "year": 2027,
+  "source": "Bimas Islam Kemenag",
+  "source_url": "https://bimasislam.kemenag.go.id/jadwal-sholat",
+  "exported_at": "2026-12-23T06:51:10.788865+00:00",
+  "location_count": 514,
+  "record_count": 187610,
+  "locations": [
+    {
+      "location_id": "1101",
+      "location_name": "KABUPATEN ACEH SELATAN",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1101.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "a2e4b3b9b3330d0c7e49a7b0bdf137306edc24fda17534ec972a8ad8f92cf8d2"
+    },
+    {
+      "location_id": "1102",
+      "location_name": "KABUPATEN ACEH TENGGARA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1102.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "7023b24a980c9a0fedec732d092d81b8b6f3b07ca67a52b82d4e15a18539c0c0"
+    },
+    {
+      "location_id": "1103",
+      "location_name": "KABUPATEN ACEH TIMUR",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1103.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "f3d7ec7ff47fde5a45a3a6a320046d3fd68c439984152baeea8caa5101a90075"
+    },
+    {
+      "location_id": "1104",
+      "location_name": "KABUPATEN ACEH TENGAH",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1104.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "3dea5b74b6c81b69a528b7f847764d8f8776a63e118f3ea106d27d072925cd96"
+    },
+    {
+      "location_id": "1105",
+      "location_name": "KABUPATEN ACEH BARAT",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1105.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "70278de7fe1ad61a6c6c8c7b6839a81be4db013580d0aaae2f1a7dac9cb317e4"
+    },
+    {
+      "location_id": "1106",
+      "location_name": "KABUPATEN ACEH BESAR",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1106.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "95bb93f49c54973e9b0558c863df7e549721f21b7563bd9413a0d7e82531b970"
+    },
+    {
+      "location_id": "1107",
+      "location_name": "KABUPATEN PIDIE",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1107.json",
+      "records": 365,
+      "bytes": 68255,
+      "sha256": "e23112cb129e80fc9430818c25a676e4576607cfb2481f9bc4c59c0cf7bb0e8c"
+    },
+    {
+      "location_id": "1108",
+      "location_name": "KABUPATEN ACEH UTARA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1108.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "e94b30c735c7c84b1fee25c18441a2918088f535b3c41f340784992473223a3b"
+    },
+    {
+      "location_id": "1109",
+      "location_name": "KABUPATEN SIMEULUE",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1109.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "b7b2c8e251c9bdb85bd5c2d120e708be57b40ca02217c78a755a109afb730c9b"
+    },
+    {
+      "location_id": "1110",
+      "location_name": "KABUPATEN ACEH SINGKIL",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1110.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "be8a74fb966e2cf6dd2d5a20800855df9baf75578aaf213f86e218f0333da25b"
+    },
+    {
+      "location_id": "1111",
+      "location_name": "KABUPATEN BIREUEN",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1111.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "a2f874ee9c22ffb48872ac2367e423305bc0707eb16a9d8aafebd325df45414b"
+    },
+    {
+      "location_id": "1112",
+      "location_name": "KABUPATEN ACEH BARAT DAYA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1112.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "92b63805c4f5f81b704e44db70fef33659842801de245f43bd0f4c2717965ecd"
+    },
+    {
+      "location_id": "1113",
+      "location_name": "KABUPATEN GAYO LUES",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1113.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "8448730ff5ed02d28f6169502055349b4b724cf7786347de35a2f12c293342a4"
+    },
+    {
+      "location_id": "1114",
+      "location_name": "KABUPATEN ACEH JAYA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1114.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "dc25cac07045ba0749ed163f5634374fe071b270259ae19433d63fc504b29860"
+    },
+    {
+      "location_id": "1115",
+      "location_name": "KABUPATEN NAGAN RAYA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1115.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "0ac88501dd02f85350639976b2c7f5e65a8698386fc0f7d0df1f495bc3040d29"
+    },
+    {
+      "location_id": "1116",
+      "location_name": "KABUPATEN ACEH TAMIANG",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1116.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "2a52d73d2630c8aa3003c6bf01a134afc6d49961700374e3a96576c2d4df429b"
+    },
+    {
+      "location_id": "1117",
+      "location_name": "KABUPATEN BENER MERIAH",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1117.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "cb592834b5c740ac5bb8ff4df6139be44e56c38d8e720cbf1a62c2ece1b07ecc"
+    },
+    {
+      "location_id": "1118",
+      "location_name": "KABUPATEN PIDIE JAYA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1118.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "be7086288689bd45f9de0ca3b1d1ad7ea63af5f572066ddeb5ef20832901f0c7"
+    },
+    {
+      "location_id": "1171",
+      "location_name": "KOTA BANDA ACEH",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1171.json",
+      "records": 365,
+      "bytes": 68252,
+      "sha256": "798e6df8382c4c1b70ab9e9b3e3eee174306a4e38850936a05b141dd8e8df4ca"
+    },
+    {
+      "location_id": "1172",
+      "location_name": "KOTA SABANG",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1172.json",
+      "records": 365,
+      "bytes": 68248,
+      "sha256": "167074899219435771776cced5a483acb231edbf7dc0dca6b534a212247952bd"
+    },
+    {
+      "location_id": "1173",
+      "location_name": "KOTA LHOKSEUMAWE",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1173.json",
+      "records": 365,
+      "bytes": 68253,
+      "sha256": "ee2a25faef4a829af86773bc84c55785012b50256ed2a4c6288108a6131a64a3"
+    },
+    {
+      "location_id": "1174",
+      "location_name": "KOTA LANGSA",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1174.json",
+      "records": 365,
+      "bytes": 68248,
+      "sha256": "d165581f6a575266e8b0d10c10b5f11b0888b547289db5cc165b6a2fb9af91dc"
+    },
+    {
+      "location_id": "1175",
+      "location_name": "KOTA SUBULUSSALAM",
+      "province_id": "11",
+      "province_name": "ACEH",
+      "file": "1175.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "dac01dae21f005b67e291196eea609b3f6573134f7a00d09ee4b0f1debc9bba3"
+    },
+    {
+      "location_id": "1201",
+      "location_name": "KABUPATEN TAPANULI TENGAH",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1201.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "a8d8199b1fe9986aaa1a5bac8476972be6fa32ec7a2433b959469e22933d4fed"
+    },
+    {
+      "location_id": "1202",
+      "location_name": "KABUPATEN TAPANULI UTARA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1202.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "bce8651176491e9c71a63e995e322638cdcf587b680cdf9f8e9928c9cbed5558"
+    },
+    {
+      "location_id": "1203",
+      "location_name": "KABUPATEN TAPANULI SELATAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1203.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "441e1411fbd3fffd7d82301632f679abe196109dd6e0412c177fdfbbfcd4e647"
+    },
+    {
+      "location_id": "1204",
+      "location_name": "KABUPATEN NIAS",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1204.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "a1b2a968e43f68270fe720ab404fe8f117c84ff62f75eee8caf5226256f718d1"
+    },
+    {
+      "location_id": "1205",
+      "location_name": "KABUPATEN LANGKAT",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1205.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "404f6fd5fc630bbde021c014c3ead6ce8e5fafbd9f889f0b59e1f66ee2f8b60d"
+    },
+    {
+      "location_id": "1206",
+      "location_name": "KABUPATEN KARO",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1206.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "36354630f58ae489a5ff53e3b6870534bb89657168cbedc2d5899536c14d5eac"
+    },
+    {
+      "location_id": "1207",
+      "location_name": "KABUPATEN DELI SERDANG",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1207.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "1a52c1ff55968a7766da5e7445cef7a8b56ee40999fba225004613cbcbbcc640"
+    },
+    {
+      "location_id": "1208",
+      "location_name": "KABUPATEN SIMALUNGUN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1208.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "fd1929d70333e26ba44a33ef60794fe1e6d5516665c87dd0049c62f117887c04"
+    },
+    {
+      "location_id": "1209",
+      "location_name": "KABUPATEN ASAHAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1209.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "988c9133512a4f8d0c6420732a9434d5324cf532c7d59f4cfa52e4a34650ea31"
+    },
+    {
+      "location_id": "1210",
+      "location_name": "KABUPATEN LABUHANBATU",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1210.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "3a71456a00a721fcb16aae0468c6b3d8bb5046ca2d188c008b02139725eb72e5"
+    },
+    {
+      "location_id": "1211",
+      "location_name": "KABUPATEN DAIRI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1211.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "7d355d6c7674b8255376f952221c4eb5942e7db920f5f5841911cbd6c479ced6"
+    },
+    {
+      "location_id": "1212",
+      "location_name": "KABUPATEN TOBA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1212.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "bb377b57a0f78aab0e82b3c87fa5e07e211ff7fbe9e45b22c15e4bcf5eb6b0a3"
+    },
+    {
+      "location_id": "1213",
+      "location_name": "KABUPATEN MANDAILING NATAL",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1213.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "8421736db28d21e7240d582b363cbbb23469534bb0c202e6b464a2fda98d7bcf"
+    },
+    {
+      "location_id": "1214",
+      "location_name": "KABUPATEN NIAS SELATAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1214.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "d7fd52c1d18ace254dfd498f8f04936984d0da96cb8ae2ef12dd6471843f04fd"
+    },
+    {
+      "location_id": "1215",
+      "location_name": "KABUPATEN PAKPAK BHARAT",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1215.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "0461a1bcbe5a7378cd0163de2639fb7bace7818379cf4d658b37e40933950793"
+    },
+    {
+      "location_id": "1216",
+      "location_name": "KABUPATEN HUMBANG HASUNDUTAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1216.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "04c904531a61894488a77056ef8cf1b957d45ec334d4aa45613c8cf5c077443a"
+    },
+    {
+      "location_id": "1217",
+      "location_name": "KABUPATEN SAMOSIR",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1217.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "71ef5eef30616f3bb08a043afcb669719eb2f3e371c5f6495a5b64d4acd0a2d9"
+    },
+    {
+      "location_id": "1218",
+      "location_name": "KABUPATEN SERDANG BEDAGAI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1218.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "743c05f37b7201200aa9166331df11db43a81213fe8813e451fa16256af4a067"
+    },
+    {
+      "location_id": "1219",
+      "location_name": "KABUPATEN BATU BARA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1219.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "c959621f2d264fac84382469aa83a440e107c79b9ede96080ded27c2b5482a96"
+    },
+    {
+      "location_id": "1220",
+      "location_name": "KABUPATEN PADANG LAWAS UTARA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1220.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "83c529fa7764ed3bd9b6295e6eafebc5e3bee92545c2519661f3786cf19f4159"
+    },
+    {
+      "location_id": "1221",
+      "location_name": "KABUPATEN PADANG LAWAS",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1221.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "273579b75bd57b8419336a5c7e21a040be62ed09b4dd5eaf3e5d474ab821074f"
+    },
+    {
+      "location_id": "1222",
+      "location_name": "KABUPATEN LABUHANBATU SELATAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1222.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "98caafea75fed5751dc023b709ed8f0f0b722af53948e08e3649128bc509b47b"
+    },
+    {
+      "location_id": "1223",
+      "location_name": "KABUPATEN LABUHANBATU UTARA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1223.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "c589b6f3c37465414aaee0a7d760ea045c8e7f984e1f8d1b3b7c11012a8025e0"
+    },
+    {
+      "location_id": "1224",
+      "location_name": "KABUPATEN NIAS UTARA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1224.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "c4f7d781f4d567ee110117c69406d643682610c3b48febae36277d4afc51ed13"
+    },
+    {
+      "location_id": "1225",
+      "location_name": "KABUPATEN NIAS BARAT",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1225.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "93458b5fc82bdd496b4d08fcb6fa2663e0afd2a19d02bbb086bdbac81f2dd981"
+    },
+    {
+      "location_id": "1271",
+      "location_name": "KOTA MEDAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1271.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "452c9870aef02d1653b049ec6e427e7fcb0b4d1c56db8bb146749799ba17eb0a"
+    },
+    {
+      "location_id": "1272",
+      "location_name": "KOTA PEMATANGSIANTAR",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1272.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "ecd17f8d00a6642a701328a1e20f212042a4cf24661b96842f9d1b8104bd0415"
+    },
+    {
+      "location_id": "1273",
+      "location_name": "KOTA SIBOLGA",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1273.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "1a6477fb10865012c98ee859d0fef15f8e03ddc20f2fa060a2cac72caced4ecf"
+    },
+    {
+      "location_id": "1274",
+      "location_name": "KOTA TANJUNGBALAI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1274.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "0e920a313369d144839279fdc84fd9da509ce4f54d882c198dfc1e247a8891f5"
+    },
+    {
+      "location_id": "1275",
+      "location_name": "KOTA BINJAI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1275.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "afacf22ee10239fe06baf76abd0fd2c0f043f8c56c4e0faf60b5001de1ee36bc"
+    },
+    {
+      "location_id": "1276",
+      "location_name": "KOTA TEBING TINGGI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1276.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "d93e0274c8d2c6b091aa60189af1c5fe5c2bd24488d2989b7eff6683dac38e18"
+    },
+    {
+      "location_id": "1277",
+      "location_name": "KOTA PADANGSIDIMPUAN",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1277.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "397ce6b50e2401415152d902ef28b2189d4c0016312a17cd580e4ac7adbc9bfa"
+    },
+    {
+      "location_id": "1278",
+      "location_name": "KOTA GUNUNGSITOLI",
+      "province_id": "12",
+      "province_name": "SUMATERA UTARA",
+      "file": "1278.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "d38cfda8289a6130786d4497010eb3b3c5f2be51efcec1b27145b546e7ece773"
+    },
+    {
+      "location_id": "1301",
+      "location_name": "KABUPATEN PESISIR SELATAN",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1301.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "76c8327f4b299ca049ab6a96cca3c7f9267943220f564047289e63469f21d2e6"
+    },
+    {
+      "location_id": "1302",
+      "location_name": "KABUPATEN SOLOK",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1302.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "1b3796c84ac76a6ce26fa310811bb861b74aa65669297d8e41353b441bad1830"
+    },
+    {
+      "location_id": "1303",
+      "location_name": "KABUPATEN SIJUNJUNG",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1303.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "c71fafab3c83b648b24e53e07cedbddcfbeeb735ba0d5afce9adb2dcada5032e"
+    },
+    {
+      "location_id": "1304",
+      "location_name": "KABUPATEN TANAH DATAR",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1304.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "39d68c7ce3ede2c121f493c0aec76c2bea12acb7ebeddea938c1645674bd36b3"
+    },
+    {
+      "location_id": "1305",
+      "location_name": "KABUPATEN PADANG PARIAMAN",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1305.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "94660527a94e43fa78a19321e0d9435aeb1370cfe01408513b25a71b7f580d49"
+    },
+    {
+      "location_id": "1306",
+      "location_name": "KABUPATEN AGAM",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1306.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "3ea5633301abb7788dc0d357e65a3aff9c5e6ddce498409da599b875546649b6"
+    },
+    {
+      "location_id": "1307",
+      "location_name": "KABUPATEN LIMA PULUH KOTA",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1307.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "05e667cfaf1786715be8b77056a2843a9157b9a851fc11b321a2e8685d938d0b"
+    },
+    {
+      "location_id": "1308",
+      "location_name": "KABUPATEN PASAMAN",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1308.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "2dfceb97291d957457c028440e62b1b8981dae188691123da28dcf688d5f2a99"
+    },
+    {
+      "location_id": "1309",
+      "location_name": "KABUPATEN KEPULAUAN MENTAWAI",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1309.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "9c04a388dd8f22c969c378291a397892943a342943d882d4753bb5f13776d24e"
+    },
+    {
+      "location_id": "1310",
+      "location_name": "KABUPATEN DHARMASRAYA",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1310.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "fb94a98a42c02ed0a50f4189f7dcf4a0eee05b5eb6ef756e20847d1c93371251"
+    },
+    {
+      "location_id": "1311",
+      "location_name": "KABUPATEN SOLOK SELATAN",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1311.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "7540283eae037b7bdc16161790d4e79a20302f125030367f701cbd69a312eec8"
+    },
+    {
+      "location_id": "1312",
+      "location_name": "KABUPATEN PASAMAN BARAT",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1312.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "aaa4ad3b1efbbbb9297bb1378873a9699682a0a091063423bc6b04c1bfc99e35"
+    },
+    {
+      "location_id": "1371",
+      "location_name": "KOTA PADANG",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1371.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "737d652c6246d5c47a9503b2b788933ce9e41c6c46aee906335aa4d60f53360f"
+    },
+    {
+      "location_id": "1372",
+      "location_name": "KOTA SOLOK",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1372.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "0f9b4592cccf1d204c15156547330a2918c15283c817359e314b5ed6a9653b21"
+    },
+    {
+      "location_id": "1373",
+      "location_name": "KOTA SAWAHLUNTO",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1373.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "121afcdf665bb5079bb1a97e9ab9ffa51a3bfdb4e8c9644513fb0f2a700b9028"
+    },
+    {
+      "location_id": "1374",
+      "location_name": "KOTA PADANG PANJANG",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1374.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "4d66c62bd8e816d152fe6d299188447d2d271ba340545cc7a48810e6daa429df"
+    },
+    {
+      "location_id": "1375",
+      "location_name": "KOTA BUKITTINGGI",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1375.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "5fefd95bae727752a78b8fd304424a8e81a988066f58a35b2c043e6697bc4f00"
+    },
+    {
+      "location_id": "1376",
+      "location_name": "KOTA PAYAKUMBUH",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1376.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "ed3cb2eb208818a7a54821c999a061c59f3fcf2480740a57007f4d9e7edf6507"
+    },
+    {
+      "location_id": "1377",
+      "location_name": "KOTA PARIAMAN",
+      "province_id": "13",
+      "province_name": "SUMATERA BARAT",
+      "file": "1377.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "2ae2c65bdcaba30b387f507b59da94251e3be5a9100ea88ea35db2a5c8f1a2bc"
+    },
+    {
+      "location_id": "1401",
+      "location_name": "KABUPATEN KAMPAR",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1401.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "d3c9e953d568207fb78ef9967ebe2b0103a00fc81ffe7ae9ea0d30b97d197d88"
+    },
+    {
+      "location_id": "1402",
+      "location_name": "KABUPATEN INDRAGIRI HULU",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1402.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "e79ac7e8e46c6d6656121c7755c8521fef0ad2bf042ebe222dabae6ba7237840"
+    },
+    {
+      "location_id": "1403",
+      "location_name": "KABUPATEN BENGKALIS",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1403.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "6dec73bc050799bb93a37cab3d2f9ca5fe9ef7923fca36048af749172c6b4c68"
+    },
+    {
+      "location_id": "1404",
+      "location_name": "KABUPATEN INDRAGIRI HILIR",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1404.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "004e70c63a2ca3926c86bed90c7fe944a58d9187e9791e94358ff878c0450abb"
+    },
+    {
+      "location_id": "1405",
+      "location_name": "KABUPATEN PELALAWAN",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1405.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "b6193a3df98dbd4a0edb37aca4c9c6063a5df6c5d23250e95fb61bb745594e85"
+    },
+    {
+      "location_id": "1406",
+      "location_name": "KABUPATEN ROKAN HULU",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1406.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "5ec3ae468e23bd14591b9b942f1ade884105131dd43fb42d0723416712243bc1"
+    },
+    {
+      "location_id": "1407",
+      "location_name": "KABUPATEN ROKAN HILIR",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1407.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "f196b74b32bdcb5e4472368099a0a1121f361198674bd66787ad68869bbc3e72"
+    },
+    {
+      "location_id": "1408",
+      "location_name": "KABUPATEN SIAK",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1408.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "3d889c9e8196c8ca7cad4d4eb282b09c6c5f1963f8bb4f5b44faa3af69530a01"
+    },
+    {
+      "location_id": "1409",
+      "location_name": "KABUPATEN KUANTAN SINGINGI",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1409.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "3628a80b8654174b7066f5c8eda9c04a3b2acce61520eaab903ab50134909bd4"
+    },
+    {
+      "location_id": "1410",
+      "location_name": "KABUPATEN KEPULAUAN MERANTI",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1410.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "13a8a74dd3e4a2033c0536a30d4e46d1b88cb55e39e02f21f29d3a8ec3145399"
+    },
+    {
+      "location_id": "1471",
+      "location_name": "KOTA PEKANBARU",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1471.json",
+      "records": 365,
+      "bytes": 68251,
+      "sha256": "da458f10b6d787c822ed3c7acc668c521fbcabc4fb7f1f069594207a984f3ffa"
+    },
+    {
+      "location_id": "1472",
+      "location_name": "KOTA DUMAI",
+      "province_id": "14",
+      "province_name": "RIAU",
+      "file": "1472.json",
+      "records": 365,
+      "bytes": 68247,
+      "sha256": "6bac9ffc3fd18f1846068f8ab41e5071daaa79a26baf628565b08ed6c353ca7d"
+    },
+    {
+      "location_id": "1501",
+      "location_name": "KABUPATEN KERINCI",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1501.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "eed6b677c2b2c4737de30cb7094b327bbb9a488a383717a3b3dd925a288666b0"
+    },
+    {
+      "location_id": "1502",
+      "location_name": "KABUPATEN MERANGIN",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1502.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "f8fe78ba194ae75ca38618daba028fd37586631d5e1899d73631425e10e9f28b"
+    },
+    {
+      "location_id": "1503",
+      "location_name": "KABUPATEN SAROLANGUN",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1503.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "b46b505e068a0ccb6cdcec00ea087052eb5084c32b389753ff0f41fd1ce2d5ee"
+    },
+    {
+      "location_id": "1504",
+      "location_name": "KABUPATEN BATANGHARI",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1504.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "f1796fff6ecf23ae26a38cc88b00e3c647d832234e571e98cbd0d7a482cd87fd"
+    },
+    {
+      "location_id": "1505",
+      "location_name": "KABUPATEN MUARO JAMBI",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1505.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "659e4b9751c58eb1ed6cdedb0fd0945636f9032b74bfefd72062155c583e8ccd"
+    },
+    {
+      "location_id": "1506",
+      "location_name": "KABUPATEN TANJUNG JABUNG BARAT",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1506.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "9ff57251b73078d7cf0f6fe6308ab5b8782ae2e0e41a66a5ab76d01b5229f968"
+    },
+    {
+      "location_id": "1507",
+      "location_name": "KABUPATEN TANJUNG JABUNG TIMUR",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1507.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "f5d13a1201d6a1f97cc4fc20df35e35f6e1c1127180b29005f4ac0e4101d2f72"
+    },
+    {
+      "location_id": "1508",
+      "location_name": "KABUPATEN BUNGO",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1508.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "cc41ef3af9123cc93decd645c8939eaaaa11b7b1f9548c406b01eec2f4aba639"
+    },
+    {
+      "location_id": "1509",
+      "location_name": "KABUPATEN TEBO",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1509.json",
+      "records": 365,
+      "bytes": 68255,
+      "sha256": "56c04e69eee87706455f3299cb15a29e4319ca264182247e8378593ce58f1cdd"
+    },
+    {
+      "location_id": "1571",
+      "location_name": "KOTA JAMBI",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1571.json",
+      "records": 365,
+      "bytes": 68248,
+      "sha256": "f24d79b2e17166b1ebc5063b40d5a45efb381c4ae0bd05c5701fe4f57620d29d"
+    },
+    {
+      "location_id": "1572",
+      "location_name": "KOTA SUNGAI PENUH",
+      "province_id": "15",
+      "province_name": "JAMBI",
+      "file": "1572.json",
+      "records": 365,
+      "bytes": 68255,
+      "sha256": "8319ce52d57d2468deae368d8d088908925a2fd4cb6cadc2e965b8921b38f6b8"
+    },
+    {
+      "location_id": "1601",
+      "location_name": "KABUPATEN OGAN KOMERING ULU",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1601.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "c86005fe00fc2efe19b649138a5f8a1af03bb50188c4bd5de2b6ebacb1c5225f"
+    },
+    {
+      "location_id": "1602",
+      "location_name": "KABUPATEN OGAN KOMERING ILIR",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1602.json",
+      "records": 365,
+      "bytes": 68280,
+      "sha256": "77eb56d208710957d8b4ca98fa37f2394d9c568decf6a65a12f065b3e191ac5f"
+    },
+    {
+      "location_id": "1603",
+      "location_name": "KABUPATEN MUARA ENIM",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1603.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "4406fe8afe6e30034c550911966173bccd9b44d90827a6776f9d564b35f8f2e3"
+    },
+    {
+      "location_id": "1604",
+      "location_name": "KABUPATEN LAHAT",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1604.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "6f2a4a2af5dfa8db5e877aa08cb78d2238cc8a7ac63ef772ee7dd80bd8214d82"
+    },
+    {
+      "location_id": "1605",
+      "location_name": "KABUPATEN MUSI RAWAS",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1605.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "da026e698239dfd910957f821123d31f217c6c12d125f65f127373b3e38c78e8"
+    },
+    {
+      "location_id": "1606",
+      "location_name": "KABUPATEN MUSI BANYUASIN",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1606.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "3d530c69fe0ae1e8d9cc18f45a6318ce27fc7853dbd5b1e4769bbd9a30a0cd02"
+    },
+    {
+      "location_id": "1607",
+      "location_name": "KABUPATEN BANYUASIN",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1607.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "576cd4eab2440f21c11febd94cd4809a769c5e9662a685adaecd6574ca7bb373"
+    },
+    {
+      "location_id": "1608",
+      "location_name": "KABUPATEN OGAN KOMERING ULU TIMUR",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1608.json",
+      "records": 365,
+      "bytes": 68285,
+      "sha256": "0b341e0cbe0f1823a28b37b5f25f1a8783ddebe05d62eddfc43bf32053eafc25"
+    },
+    {
+      "location_id": "1609",
+      "location_name": "KABUPATEN OGAN KOMERING ULU SELATAN",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1609.json",
+      "records": 365,
+      "bytes": 68287,
+      "sha256": "045b20cc46108570b7e03d80de8a281682d357739442ab0bc3297c0693358cd3"
+    },
+    {
+      "location_id": "1610",
+      "location_name": "KABUPATEN OGAN ILIR",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1610.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "45a3797ff2635ed03df26b63e0625e2da765bf4bb874a07ede7b9401c39c1fa2"
+    },
+    {
+      "location_id": "1611",
+      "location_name": "KABUPATEN EMPAT LAWANG",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1611.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "af34f22d95461f238da08bd77d0e3e129426a2fce4e36e117a828b0cfd208de4"
+    },
+    {
+      "location_id": "1612",
+      "location_name": "KABUPATEN PENUKAL ABAB LEMATANG ILIR",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1612.json",
+      "records": 365,
+      "bytes": 68288,
+      "sha256": "8be38a9ab9b10f879c53cfb2bf3809bcd0b3238b5676e8e9f2e8ca7b11b6f053"
+    },
+    {
+      "location_id": "1613",
+      "location_name": "KABUPATEN MUSI RAWAS UTARA",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1613.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "04b6f4bf22033eae79ac1b741219a8498fe2e1d5f80d46af3232c86d42526a86"
+    },
+    {
+      "location_id": "1671",
+      "location_name": "KOTA PALEMBANG",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1671.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "47854e3779194eb02f57311021d6463f648efc74bd63f2a3d5784cdb1abfba54"
+    },
+    {
+      "location_id": "1672",
+      "location_name": "KOTA PAGAR ALAM",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1672.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "07160f6641f740c12fa698fbbe788a6975c312c24381389aed89321ba67d9e5e"
+    },
+    {
+      "location_id": "1673",
+      "location_name": "KOTA LUBUK LINGGAU",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1673.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "84d1de2314cf576715cb51fa6a954dc351226bdcd91ec6297c1eefc17aff0d22"
+    },
+    {
+      "location_id": "1674",
+      "location_name": "KOTA PRABUMULIH",
+      "province_id": "16",
+      "province_name": "SUMATERA SELATAN",
+      "file": "1674.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "cb52e6c42cc9ed4863ecafe59516eb965f6f31c7137afe64ddd03ed37d2cc22e"
+    },
+    {
+      "location_id": "1701",
+      "location_name": "KABUPATEN BENGKULU SELATAN",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1701.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "acdde63118c4f49854f66a24f7cc115f6d0304d85520179be1b5e63db56e7620"
+    },
+    {
+      "location_id": "1702",
+      "location_name": "KABUPATEN REJANG LEBONG",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1702.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "f2d5e5cf1a3eb8f9e8c1f4b2ca3fb2dc391ac6ecfa4d37340b4b31fcc6e8e878"
+    },
+    {
+      "location_id": "1703",
+      "location_name": "KABUPATEN BENGKULU UTARA",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1703.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "b4ae88eba083f6d2062c557e5ffb625ecb67cca7677988a4f702c7d441be45e9"
+    },
+    {
+      "location_id": "1704",
+      "location_name": "KABUPATEN KAUR",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1704.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "cea39866fb67a949e7edadcb4d2aee983ad3eabeb3310af820433dddc093b23c"
+    },
+    {
+      "location_id": "1705",
+      "location_name": "KABUPATEN SELUMA",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1705.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "b06759b8c6707a4cc4927a6f79c4322498c0f8b15612e725cd84fff0fe94fc34"
+    },
+    {
+      "location_id": "1706",
+      "location_name": "KABUPATEN MUKOMUKO",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1706.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "de8fae5396322fb911ec3c8f0e56e996a13fbf9710ff13db866b7a4598ca9b66"
+    },
+    {
+      "location_id": "1707",
+      "location_name": "KABUPATEN LEBONG",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1707.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "18a40f2caf6b09dc6cfae7d95ec324c523d4660b9011bc2084925318ea7dbca1"
+    },
+    {
+      "location_id": "1708",
+      "location_name": "KABUPATEN KEPAHIANG",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1708.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "91cd7a9bbc3861b39b3c4c22d2fd5f79f8aa4c810f0b784db38c5dd9104f5f74"
+    },
+    {
+      "location_id": "1709",
+      "location_name": "KABUPATEN BENGKULU TENGAH",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1709.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "6bc5b24b190eb00b3da4fb1adb2160912f3c1a8fe766c07bfa6c0486ad88aab5"
+    },
+    {
+      "location_id": "1771",
+      "location_name": "KOTA BENGKULU",
+      "province_id": "17",
+      "province_name": "BENGKULU",
+      "file": "1771.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "b43717bffcb3e899e7e9b8c22a9a483508047e0349af584fdbe2f3c3d14d38b6"
+    },
+    {
+      "location_id": "1801",
+      "location_name": "KABUPATEN LAMPUNG SELATAN",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1801.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "e98c69ef2eb6126f8ec4c111cba3b5d8eafa0d9a29e749276231b45ef5468805"
+    },
+    {
+      "location_id": "1802",
+      "location_name": "KABUPATEN LAMPUNG TENGAH",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1802.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "458fbc774c8ce1afa0be8d4666554953d722bb73062d4282fafbc4925690d16b"
+    },
+    {
+      "location_id": "1803",
+      "location_name": "KABUPATEN LAMPUNG UTARA",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1803.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "1dd210b40818e231d0100d988c25e81906c8ea7187386d413032f3eba6031da8"
+    },
+    {
+      "location_id": "1804",
+      "location_name": "KABUPATEN LAMPUNG BARAT",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1804.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "5592f8f03e80e181b2daaa4ba00a3ef0b284c90677672c075150c3c922548900"
+    },
+    {
+      "location_id": "1805",
+      "location_name": "KABUPATEN TULANG BAWANG",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1805.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "120d1a6463f49aa66fd152d3df579ac750132719877a1bc849734f2b328e3a89"
+    },
+    {
+      "location_id": "1806",
+      "location_name": "KABUPATEN TANGGAMUS",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1806.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "714dd151acd0eecc68c19e576e9d71c8ace0d5b236de9db86a96d935da919bd5"
+    },
+    {
+      "location_id": "1807",
+      "location_name": "KABUPATEN LAMPUNG TIMUR",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1807.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "3a4493fadf27eccc1fcafaac2e03756586f29c8fc0a12b1b399230b1b0dc4ae0"
+    },
+    {
+      "location_id": "1808",
+      "location_name": "KABUPATEN WAY KANAN",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1808.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "3de81629116019b7973cebdd775976a257605401f0d44ffec9b4b70ee6a28901"
+    },
+    {
+      "location_id": "1809",
+      "location_name": "KABUPATEN PESAWARAN",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1809.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "4882dc536cee50339c5c90e83095e1cb93577275d7b8e94f8be64e26c962f791"
+    },
+    {
+      "location_id": "1810",
+      "location_name": "KABUPATEN PRINGSEWU",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1810.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "1d2e122b30c8489977b343ee27a85099088601a06ac9352365ba65cf13ae2421"
+    },
+    {
+      "location_id": "1811",
+      "location_name": "KABUPATEN MESUJI",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1811.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "daea0e23d6b02ec39ce63f7529374deb0d983449927a0c43ab8ed5b6018d25fb"
+    },
+    {
+      "location_id": "1812",
+      "location_name": "KABUPATEN TULANG BAWANG BARAT",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1812.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "9a1eb6bef336c2fed9f82c0fd66293c785bb3a3ed9f5596069a0420a69390d3a"
+    },
+    {
+      "location_id": "1813",
+      "location_name": "KABUPATEN PESISIR BARAT",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1813.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "8fe78386fcab3c255f09a0a34bd83a97af80ab4ba052e4b67fc2a59bd8faebe9"
+    },
+    {
+      "location_id": "1871",
+      "location_name": "KOTA BANDAR LAMPUNG",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1871.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "7cbecb69457392be887c53cbf3f33aa536e5205a04572997753775fddacbb026"
+    },
+    {
+      "location_id": "1872",
+      "location_name": "KOTA METRO",
+      "province_id": "18",
+      "province_name": "LAMPUNG",
+      "file": "1872.json",
+      "records": 365,
+      "bytes": 68250,
+      "sha256": "fe6b5f901b24ffd93e15480521619e885eefb04161665c3743e7eec0bf2d6a5a"
+    },
+    {
+      "location_id": "1901",
+      "location_name": "KABUPATEN BANGKA",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1901.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "dceb1da9de4739bbc48f8c1ce1fa9747469acd4eb84f0a59e105ef98c26f49cf"
+    },
+    {
+      "location_id": "1902",
+      "location_name": "KABUPATEN BELITUNG",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1902.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "91752f931417da93cab1cb5dcbc323a23e057bfdd2c9b60211adb70bc793ae2f"
+    },
+    {
+      "location_id": "1903",
+      "location_name": "KABUPATEN BANGKA SELATAN",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1903.json",
+      "records": 365,
+      "bytes": 68285,
+      "sha256": "0fd20a3ee1b901eed02bb2acaecacf2ee75613c29037c8f9063ddd60b98a7b80"
+    },
+    {
+      "location_id": "1904",
+      "location_name": "KABUPATEN BANGKA TENGAH",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1904.json",
+      "records": 365,
+      "bytes": 68284,
+      "sha256": "e6d22a82b0e9764a6529450c5a753d576187756ba237fb8b384d13d242cf9e66"
+    },
+    {
+      "location_id": "1905",
+      "location_name": "KABUPATEN BANGKA BARAT",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1905.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "afac18cfcb6b6ff764d01a58e9d43f489498d30a38171f2a162d4b883289829b"
+    },
+    {
+      "location_id": "1906",
+      "location_name": "KABUPATEN BELITUNG TIMUR",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1906.json",
+      "records": 365,
+      "bytes": 68285,
+      "sha256": "f07b0cd538a51a0c3431e03ba5b38e8778553b408242e34c40f637e5ee4aae49"
+    },
+    {
+      "location_id": "1971",
+      "location_name": "KOTA PANGKAL PINANG",
+      "province_id": "19",
+      "province_name": "KEPULAUAN BANGKA BELITUNG",
+      "file": "1971.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "da8454fc007ed7e1c91374d9ed3f6b47f3463b89848abd1837a0136d34b3f5a1"
+    },
+    {
+      "location_id": "2101",
+      "location_name": "KABUPATEN BINTAN",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2101.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "031fd5d2fc8517de6cd4fdc0967dd7703c2099165c679117db55728d37aae9b9"
+    },
+    {
+      "location_id": "2102",
+      "location_name": "KABUPATEN KARIMUN",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2102.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "7b56633b893fcaa69ca90c50927d3425e23aa91ff24b496b25748d658192581c"
+    },
+    {
+      "location_id": "2103",
+      "location_name": "KABUPATEN NATUNA",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2103.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "c3e3dfd32c42fbe7f1ea99e0961e2d121bf137d229163afaeff418dad9a9f40b"
+    },
+    {
+      "location_id": "2104",
+      "location_name": "KABUPATEN LINGGA",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2104.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "e0e531d9c6c000ce65b5a8d660bac508e8637a5d0898ab10cbf2618f9a51c94f"
+    },
+    {
+      "location_id": "2105",
+      "location_name": "KABUPATEN KEPULAUAN ANAMBAS",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2105.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "b0121c89ac5ea755e36049d153f55992977456eea8e60f2b3d019f4146eddda1"
+    },
+    {
+      "location_id": "2171",
+      "location_name": "KOTA BATAM",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2171.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "62f1ed89b68529d75ed6b13240c4edba9e26bac5cfaa2f9110c79930b60a5439"
+    },
+    {
+      "location_id": "2172",
+      "location_name": "KOTA TANJUNG PINANG",
+      "province_id": "21",
+      "province_name": "KEPULAUAN RIAU",
+      "file": "2172.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "4e23dc5731887eacd3f3f611b45dc40d2dfb6bffbf079fbd527f42920630727e"
+    },
+    {
+      "location_id": "3101",
+      "location_name": "KABUPATEN ADMINISTRASI KEPULAUAN SERIBU",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3101.json",
+      "records": 365,
+      "bytes": 68304,
+      "sha256": "509d1f101f93a52045c156097ece5c8992499922049fde7fb5158cf9f6aabdc8"
+    },
+    {
+      "location_id": "3171",
+      "location_name": "KOTA ADMINISTRASI JAKARTA PUSAT",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3171.json",
+      "records": 365,
+      "bytes": 68293,
+      "sha256": "ea70fcd548d5e91dd142cfe6f3432b7cecb38d92c2941c1dd61957bac0ee062f"
+    },
+    {
+      "location_id": "3172",
+      "location_name": "KOTA ADMINISTRASI JAKARTA UTARA",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3172.json",
+      "records": 365,
+      "bytes": 68293,
+      "sha256": "7accd6e01f406b662c5c5e80d21f9f2e882b444a908908b036fe2c0bd6b8c863"
+    },
+    {
+      "location_id": "3173",
+      "location_name": "KOTA ADMINISTRASI JAKARTA BARAT",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3173.json",
+      "records": 365,
+      "bytes": 68293,
+      "sha256": "677240cc361f0203c1230be22a3f31cd41873d0060ae85390a2b5529e68b65b7"
+    },
+    {
+      "location_id": "3174",
+      "location_name": "KOTA ADMINISTRASI JAKARTA SELATAN",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3174.json",
+      "records": 365,
+      "bytes": 68295,
+      "sha256": "146917bfaf2f4f509f28f711b4366edbcfb79f75badab03169cba65a0339caf1"
+    },
+    {
+      "location_id": "3175",
+      "location_name": "KOTA ADMINISTRASI JAKARTA TIMUR",
+      "province_id": "31",
+      "province_name": "DAERAH KHUSUS IBUKOTA JAKARTA",
+      "file": "3175.json",
+      "records": 365,
+      "bytes": 68293,
+      "sha256": "3aa0dfd37bbb8627d168b95c5a829ff2e639f74f508ddfbe67964d176eb4cc30"
+    },
+    {
+      "location_id": "3201",
+      "location_name": "KABUPATEN BOGOR",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3201.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "e6c1f530f1202038addb37cc198150e272482bbbe7edcb78ad66dceaf994510c"
+    },
+    {
+      "location_id": "3202",
+      "location_name": "KABUPATEN SUKABUMI",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3202.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "204a8cf6def2d6a059771e398d0e33f01a347d32bb97f09b072b3b9555794987"
+    },
+    {
+      "location_id": "3203",
+      "location_name": "KABUPATEN CIANJUR",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3203.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "0700bb7abfa25ba57a443f57f5345e58f55957a3cba3ad7d86be302168ea588e"
+    },
+    {
+      "location_id": "3204",
+      "location_name": "KABUPATEN BANDUNG",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3204.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "b0f3bd2c1d9eb74a02191384849013a93299d8974fbd1c1e111ff9c5c454b8c3"
+    },
+    {
+      "location_id": "3205",
+      "location_name": "KABUPATEN GARUT",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3205.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "0e6f535f87859166b1051b0973e8c6a13588c802c3dd031b0f0d23056516ced0"
+    },
+    {
+      "location_id": "3206",
+      "location_name": "KABUPATEN TASIKMALAYA",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3206.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "5fe58355acee51cb2ac37d3c987968c419eee355f0838ed2fca6ae7a819b56f2"
+    },
+    {
+      "location_id": "3207",
+      "location_name": "KABUPATEN CIAMIS",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3207.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "759c02ad52d9577564971c8787aa12f994037e0af5eb1a53a944063a460ad6fe"
+    },
+    {
+      "location_id": "3208",
+      "location_name": "KABUPATEN KUNINGAN",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3208.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "4670871b67e3b8c8ed4bf1ab31531a24a9f97f8c9119747f8a07b63f933dd9dd"
+    },
+    {
+      "location_id": "3209",
+      "location_name": "KABUPATEN CIREBON",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3209.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "5724c738ade5854388e64c342735a96fc47af05a46465ab0417e032a1f05f162"
+    },
+    {
+      "location_id": "3210",
+      "location_name": "KABUPATEN MAJALENGKA",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3210.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "19379c17183ad42f364844fce2b2b7805a13a9751c54eb1cf4136aa0d4303d33"
+    },
+    {
+      "location_id": "3211",
+      "location_name": "KABUPATEN SUMEDANG",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3211.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "5d2c335200d5bfda0cbcf886d0b31b54cf41ee1c8d90458f17860640bd959459"
+    },
+    {
+      "location_id": "3212",
+      "location_name": "KABUPATEN INDRAMAYU",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3212.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "17bcf27d0c575541b94bce700f1a3faff31eb2e49acc274eb12f5a232b48321b"
+    },
+    {
+      "location_id": "3213",
+      "location_name": "KABUPATEN SUBANG",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3213.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "a58fb2fd2541272e154831407c1b98a36c7b3bf41198ecf3289e9520d3fcb9a8"
+    },
+    {
+      "location_id": "3214",
+      "location_name": "KABUPATEN PURWAKARTA",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3214.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "e1a1c378ecec5ffc6f5997e60cd5d066a5f803df71b8ef6c65a56fdfb61e138d"
+    },
+    {
+      "location_id": "3215",
+      "location_name": "KABUPATEN KARAWANG",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3215.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "dcc5f57df58a96e6c4d6ccbe630198a2ab01f613987744bf4e9d44c6afe6365a"
+    },
+    {
+      "location_id": "3216",
+      "location_name": "KABUPATEN BEKASI",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3216.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "3723d342140bba5c246dd619ea090036b8f760e4f8bb5bf929f18ae4ebde5417"
+    },
+    {
+      "location_id": "3217",
+      "location_name": "KABUPATEN BANDUNG BARAT",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3217.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "48be27a9911597e1119c55b83f535b83ce8aafb0576f3ce44f47da281c3e6650"
+    },
+    {
+      "location_id": "3218",
+      "location_name": "KABUPATEN PANGANDARAN",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3218.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "3f250eb57576abbd58ffb61cc4994c627552dfcb04fcd2c6df77a5972de11c61"
+    },
+    {
+      "location_id": "3271",
+      "location_name": "KOTA BOGOR",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3271.json",
+      "records": 365,
+      "bytes": 68253,
+      "sha256": "b3c2b14fd3959fb0b3f67ff21ad4b396559ca88b0b73b5ccc12b06ec4b805e22"
+    },
+    {
+      "location_id": "3272",
+      "location_name": "KOTA SUKABUMI",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3272.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "905dd3b9b629dcb6a04fe24f326218b66a04b08a77b433d211bc9156d1206be4"
+    },
+    {
+      "location_id": "3273",
+      "location_name": "KOTA BANDUNG",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3273.json",
+      "records": 365,
+      "bytes": 68255,
+      "sha256": "95262bac64ea4b0b18af7c9917f934bc40c097b8623117703f4465de332ca7d4"
+    },
+    {
+      "location_id": "3274",
+      "location_name": "KOTA CIREBON",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3274.json",
+      "records": 365,
+      "bytes": 68255,
+      "sha256": "06f070aa778158f1449820bdaf07742807c8e598a68baac66b504e52bf38bdd8"
+    },
+    {
+      "location_id": "3275",
+      "location_name": "KOTA BEKASI",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3275.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "eb1b5612ab790c0ba21bcbaf94b1e518928c8a547c2fb3d101cbfc594707bdf1"
+    },
+    {
+      "location_id": "3276",
+      "location_name": "KOTA DEPOK",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3276.json",
+      "records": 365,
+      "bytes": 68253,
+      "sha256": "58dec2ce9601f96557ad45f86f1325d9ca2a9443f9ce07ee9851454da1bb4812"
+    },
+    {
+      "location_id": "3277",
+      "location_name": "KOTA CIMAHI",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3277.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "5124f01b27970f3b4f386c167b53ecffdbee45a332e4a5afab7cd37a50d728a5"
+    },
+    {
+      "location_id": "3278",
+      "location_name": "KOTA TASIKMALAYA",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3278.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "d40e84182dee16c6872835d5c57b5212edc4fa44fa5ef222d7b3a51f568dcfea"
+    },
+    {
+      "location_id": "3279",
+      "location_name": "KOTA BANJAR",
+      "province_id": "32",
+      "province_name": "JAWA BARAT",
+      "file": "3279.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "71321ff0d871fe6357aa01f72c40261c4c593ef127b8cdf4536373b73bea80a2"
+    },
+    {
+      "location_id": "3301",
+      "location_name": "KABUPATEN CILACAP",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3301.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "d881d340c38135e33575fd667ba29ad6588b5b2d3f33b4976cae8f3716c27aca"
+    },
+    {
+      "location_id": "3302",
+      "location_name": "KABUPATEN BANYUMAS",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3302.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "6fe52b873afb034662f900c1f90096fa5d4d835936401461fcb84aea2c4bad4a"
+    },
+    {
+      "location_id": "3303",
+      "location_name": "KABUPATEN PURBALINGGA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3303.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "329268d71d37b29926f77131366a2085595553333e623956af4551d69e09ee56"
+    },
+    {
+      "location_id": "3304",
+      "location_name": "KABUPATEN BANJARNEGARA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3304.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "706c91aa5d552296c77d45faa349a2168d055ac40861edbacb8ad3f488e18a27"
+    },
+    {
+      "location_id": "3305",
+      "location_name": "KABUPATEN KEBUMEN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3305.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "ea58c67c60e69834a422b9022f0614c7469e930b1db85740410bfbe56485495d"
+    },
+    {
+      "location_id": "3306",
+      "location_name": "KABUPATEN PURWOREJO",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3306.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "337a456b38145afdb700fea6ee7f5f2970a8d2f6f1f2ebc64301290cc2618b73"
+    },
+    {
+      "location_id": "3307",
+      "location_name": "KABUPATEN WONOSOBO",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3307.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "9b103521a6becd758b426679682239e1eb5ea18627e4451e4539314a7f1e0e24"
+    },
+    {
+      "location_id": "3308",
+      "location_name": "KABUPATEN MAGELANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3308.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "086ce863c7b498ecce4e2d6c58db4e08773a8e1ddb41e148f46b93e5bdd5adb8"
+    },
+    {
+      "location_id": "3309",
+      "location_name": "KABUPATEN BOYOLALI",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3309.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "aede630233a66b32159dd112d18af15ca9e23f5926f11c32e02ed4f896bbb8b5"
+    },
+    {
+      "location_id": "3310",
+      "location_name": "KABUPATEN KLATEN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3310.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "ea17799fb4e72985fe49f9a9b2fd397cd0b78361b812bc1c84e748ac8822e90b"
+    },
+    {
+      "location_id": "3311",
+      "location_name": "KABUPATEN SUKOHARJO",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3311.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "98826f952347df2fd8ed951754e8e068a30e858c2713bf9893e41ef4a7a675eb"
+    },
+    {
+      "location_id": "3312",
+      "location_name": "KABUPATEN WONOGIRI",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3312.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "b519bf1ecd0b5d0d2f73b9c1327bdbfc20efa78dae0c5697580e3710ce814c02"
+    },
+    {
+      "location_id": "3313",
+      "location_name": "KABUPATEN KARANGANYAR",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3313.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "c1a3cb3e281c1685134bc87c94c123f6f0c3f3682f29050f801541c7483e66d5"
+    },
+    {
+      "location_id": "3314",
+      "location_name": "KABUPATEN SRAGEN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3314.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "11df987c8d3f2d5adf5545c22efcbfab5a34089ee2d6a2385c5134f59796aab4"
+    },
+    {
+      "location_id": "3315",
+      "location_name": "KABUPATEN GROBOGAN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3315.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "cfb4d70f3d99f0bed91459bd00551b65c3656c9ad2f6fc5464c06fdde13f4165"
+    },
+    {
+      "location_id": "3316",
+      "location_name": "KABUPATEN BLORA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3316.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "60825c9433ffd2ace508fcbe23d7e2d544a2ca38444c13b6a402914670ddc68f"
+    },
+    {
+      "location_id": "3317",
+      "location_name": "KABUPATEN REMBANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3317.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "74d7ec6d5ad5e29cc2057efaca36d8ed09090a8e601d3a22e054796fc71bc9a8"
+    },
+    {
+      "location_id": "3318",
+      "location_name": "KABUPATEN PATI",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3318.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "fdb6ad1c45646b99d4fa6121254614ef7f4ae72bb5d75842eec898e3b60cb18d"
+    },
+    {
+      "location_id": "3319",
+      "location_name": "KABUPATEN KUDUS",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3319.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "e83ce50f7ffccdc343e829978c85affaf7d20ea8aaaffe1d6530581d92f0b44d"
+    },
+    {
+      "location_id": "3320",
+      "location_name": "KABUPATEN JEPARA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3320.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "583de91d0f1a3a5264991d28bfe273aed1ebac32b9558dc0dee4656a5302536b"
+    },
+    {
+      "location_id": "3321",
+      "location_name": "KABUPATEN DEMAK",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3321.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "51100663debd2a3c9590a12c122ba788e62459aa1278996b1b69578fc35eb545"
+    },
+    {
+      "location_id": "3322",
+      "location_name": "KABUPATEN SEMARANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3322.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "819569f5ed59c76fd8a08f27f53ede6c99acbca0544a6cbf077f122ff3d17e88"
+    },
+    {
+      "location_id": "3323",
+      "location_name": "KABUPATEN TEMANGGUNG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3323.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "51251155953c677de1165c92b002934a5a63bc6030dbd19039dc09f39ecfcea3"
+    },
+    {
+      "location_id": "3324",
+      "location_name": "KABUPATEN KENDAL",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3324.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "3142431d6a11ed8ac972181f764a985a77a6281e383e5cdc1ed2ca8f7ac9c466"
+    },
+    {
+      "location_id": "3325",
+      "location_name": "KABUPATEN BATANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3325.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "7f547b0c72359b1d8ec737b69bef5a2d94b7708ae7081ce43ae2f37e68088628"
+    },
+    {
+      "location_id": "3326",
+      "location_name": "KABUPATEN PEKALONGAN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3326.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "0aead1678697ab116566f49131c4fffcd0a15554395c2f848ce26bae3b697f67"
+    },
+    {
+      "location_id": "3327",
+      "location_name": "KABUPATEN PEMALANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3327.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "c49f04c9441147b704255c91542076e8f39602fc6330c34c806a252bbd841b83"
+    },
+    {
+      "location_id": "3328",
+      "location_name": "KABUPATEN TEGAL",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3328.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "4c76ea1869f959e7df5ca81ef874883cb9cd5e956b6ad82cbc1604cd7500bbd8"
+    },
+    {
+      "location_id": "3329",
+      "location_name": "KABUPATEN BREBES",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3329.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "3fa47d303869307e74e8df070ebd0d6ed956c78e1dd9b25f73d3bb1567b72564"
+    },
+    {
+      "location_id": "3371",
+      "location_name": "KOTA MAGELANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3371.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "13473056fc02b13fbaada23e1e0336bc9b9578560dafbb10a254721defc2c624"
+    },
+    {
+      "location_id": "3372",
+      "location_name": "KOTA SURAKARTA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3372.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "3bd73227e9f719f18a71c0e22999841735760433bf79c5a86ed453892959e4b5"
+    },
+    {
+      "location_id": "3373",
+      "location_name": "KOTA SALATIGA",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3373.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "cb8a2620cd3a8188846d6f7e717526773c019c2ee5294ff09f0f74c3972d1e1b"
+    },
+    {
+      "location_id": "3374",
+      "location_name": "KOTA SEMARANG",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3374.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "6276d700a26b29aa8b29c03876c5be5750203d6e7392e5c2a3967617e051a5ba"
+    },
+    {
+      "location_id": "3375",
+      "location_name": "KOTA PEKALONGAN",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3375.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "6a24df69a0d32aaf66a222922e4c8a412a90a7e27785d9735961cfc28c4ce8a8"
+    },
+    {
+      "location_id": "3376",
+      "location_name": "KOTA TEGAL",
+      "province_id": "33",
+      "province_name": "JAWA TENGAH",
+      "file": "3376.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "65a70ad981fbcfe729416c1f219e4666ecd9e0ee3d3912e8ba3efe9c62281397"
+    },
+    {
+      "location_id": "3401",
+      "location_name": "KABUPATEN KULON PROGO",
+      "province_id": "34",
+      "province_name": "DAERAH ISTIMEWA YOGYAKARTA",
+      "file": "3401.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "ed2de722a549c2ac24a793943420989f4317aae250d9ae837ae0ca3dee3d871d"
+    },
+    {
+      "location_id": "3402",
+      "location_name": "KABUPATEN BANTUL",
+      "province_id": "34",
+      "province_name": "DAERAH ISTIMEWA YOGYAKARTA",
+      "file": "3402.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "979d8b33de24264f66b2b407b0234fc62cc0f694c3671e574c4d3e8027b36778"
+    },
+    {
+      "location_id": "3403",
+      "location_name": "KABUPATEN GUNUNGKIDUL",
+      "province_id": "34",
+      "province_name": "DAERAH ISTIMEWA YOGYAKARTA",
+      "file": "3403.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "70719ec14fde13a54f470c4a9ddba773a63aeab8861e2267dfaea34e3bd3c8b2"
+    },
+    {
+      "location_id": "3404",
+      "location_name": "KABUPATEN SLEMAN",
+      "province_id": "34",
+      "province_name": "DAERAH ISTIMEWA YOGYAKARTA",
+      "file": "3404.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "e2943f05287d0740a7e23a54050cf6f890bb0cbed37e5ac31ccd6303ff82dcf2"
+    },
+    {
+      "location_id": "3471",
+      "location_name": "KOTA YOGYAKARTA",
+      "province_id": "34",
+      "province_name": "DAERAH ISTIMEWA YOGYAKARTA",
+      "file": "3471.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "1e037e192416f5f23ce8829c3423f3af3373f6de8c2c9ddb026b69661674e63d"
+    },
+    {
+      "location_id": "3501",
+      "location_name": "KABUPATEN PACITAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3501.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "dafb336d3d9a59417c1ca8ee8d3bc88941b91ce5823d16643a84129b05b8cdca"
+    },
+    {
+      "location_id": "3502",
+      "location_name": "KABUPATEN PONOROGO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3502.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "da363aecb342422a70ee6b8b78d0fcc778eb5a2cbcbc3c1c7028e831eebe9af8"
+    },
+    {
+      "location_id": "3503",
+      "location_name": "KABUPATEN TRENGGALEK",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3503.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "a27c1f54986c4e89f74065f05e7783fb3b59dee10001903e3c85aa12c75cff33"
+    },
+    {
+      "location_id": "3504",
+      "location_name": "KABUPATEN TULUNGAGUNG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3504.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "8b2bc61d7609896c3bf059403a466daa6136629d42fd56b023c69ec0bb2046af"
+    },
+    {
+      "location_id": "3505",
+      "location_name": "KABUPATEN BLITAR",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3505.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "f5bb122c8e4c8b469878b08267ba087d4ab05232d8b381f336c0a90aaa6e6d9d"
+    },
+    {
+      "location_id": "3506",
+      "location_name": "KABUPATEN KEDIRI",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3506.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "b8acc4072ee4fc75c7d475137c1c9ecaf4cb294ddd3f4c31c5a1c178e7cded0b"
+    },
+    {
+      "location_id": "3507",
+      "location_name": "KABUPATEN MALANG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3507.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "0da06ecd5088fada1a4035143a7e560fb2e86ad5ca1905f5f74394a2243d7385"
+    },
+    {
+      "location_id": "3508",
+      "location_name": "KABUPATEN LUMAJANG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3508.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "42181534ec3227a75ca50e22d6ce86cc162eed1ebea4f961d6a4ba0a25294a53"
+    },
+    {
+      "location_id": "3509",
+      "location_name": "KABUPATEN JEMBER",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3509.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "9cb54f00a6e336b2c0ba0d46c7f132404f82d9c8069135a984c90182247c804c"
+    },
+    {
+      "location_id": "3510",
+      "location_name": "KABUPATEN BANYUWANGI",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3510.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "f4b3a9d9402a4f110b0d666533c978a5a6cb3c28a8ab2c0f19201bec9f2edee5"
+    },
+    {
+      "location_id": "3511",
+      "location_name": "KABUPATEN BONDOWOSO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3511.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "67fe8977575eadac65669a713a55c6f70ec9a53386d5604f78db200aba99c2b2"
+    },
+    {
+      "location_id": "3512",
+      "location_name": "KABUPATEN SITUBONDO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3512.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "b38df71fba08ff3f50a07cc85be089d54d8035b13aae0c4eefa58ce8238474e2"
+    },
+    {
+      "location_id": "3513",
+      "location_name": "KABUPATEN PROBOLINGGO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3513.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "d7b548f4f494e207cac8569a425d6a32b82a2ad375aaff60c39e8897ce7ee5bb"
+    },
+    {
+      "location_id": "3514",
+      "location_name": "KABUPATEN PASURUAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3514.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "d00d79e4b269699e44dfa7d2ac140483cee9aebceb85e614fedcb20d675ef6b5"
+    },
+    {
+      "location_id": "3515",
+      "location_name": "KABUPATEN SIDOARJO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3515.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "5f2232350ae825ab09b9b778764a39df3913858692fffba7b373e788d7867ba0"
+    },
+    {
+      "location_id": "3516",
+      "location_name": "KABUPATEN MOJOKERTO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3516.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "b811c6f822c3f1035a56841ce6d2457f94a3532259aa66dfba3948c85493182b"
+    },
+    {
+      "location_id": "3517",
+      "location_name": "KABUPATEN JOMBANG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3517.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "50b8c00cb7ac34a1a0b7ed670436ed8d8c5a7b63975a2c2e7268a5d4b660af70"
+    },
+    {
+      "location_id": "3518",
+      "location_name": "KABUPATEN NGANJUK",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3518.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "32b4756eba432110c4299e031b25ef0a4e1426835374c98a9b57609a478e2347"
+    },
+    {
+      "location_id": "3519",
+      "location_name": "KABUPATEN MADIUN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3519.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "ce534040ec61eb9fb673a3546b0ff4eac1a090f83254b5875a2e2647fcec7ed4"
+    },
+    {
+      "location_id": "3520",
+      "location_name": "KABUPATEN MAGETAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3520.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "feb535aa52098497b895e9689b77754027cb8e46605056c6d822c0ab8567c34f"
+    },
+    {
+      "location_id": "3521",
+      "location_name": "KABUPATEN NGAWI",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3521.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "1dd12e041b1ed7a4d1b70c3c96310c4ccf22813efae181df94091eee47df53b0"
+    },
+    {
+      "location_id": "3522",
+      "location_name": "KABUPATEN BOJONEGORO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3522.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "c987ddd87b38bdd672efad6a3b3c241aacb60f183ef813196d7ef6c925a1b192"
+    },
+    {
+      "location_id": "3523",
+      "location_name": "KABUPATEN TUBAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3523.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "58317bc95fdf3bcee1b90e728508d7acdd5ae5759a3c83279951fc07a59f7ff8"
+    },
+    {
+      "location_id": "3524",
+      "location_name": "KABUPATEN LAMONGAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3524.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "e059dff97d053c5c583de7143c74376c63b425ee588b9abbe291f77930c7f279"
+    },
+    {
+      "location_id": "3525",
+      "location_name": "KABUPATEN GRESIK",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3525.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "a48d5c67f56657dfc809c50caaf371fdd3d9246217ca27165b3f71cc5538df30"
+    },
+    {
+      "location_id": "3526",
+      "location_name": "KABUPATEN BANGKALAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3526.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "5c8fea3da352621f154e5fc49257fe68e2144a774ee94719ee8712c30cce75b3"
+    },
+    {
+      "location_id": "3527",
+      "location_name": "KABUPATEN SAMPANG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3527.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "2d1db5afc83239a0615656589ed98e243360b2968dc70a4314ede5c63840c720"
+    },
+    {
+      "location_id": "3528",
+      "location_name": "KABUPATEN PAMEKASAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3528.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "f0426c0a59e5c720af27f8a1f4f55bb31aa58380117a5e0e76ccdcf499feeefe"
+    },
+    {
+      "location_id": "3529",
+      "location_name": "KABUPATEN SUMENEP",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3529.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "6e518042843703f42a9830f0763617f026b6cdcfafd576cdd99bd62de1233b43"
+    },
+    {
+      "location_id": "3571",
+      "location_name": "KOTA KEDIRI",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3571.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "76069b4d1f67709e57f8a1ad87fd570815b971bab351a687255a5a7cfbd2afa3"
+    },
+    {
+      "location_id": "3572",
+      "location_name": "KOTA BLITAR",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3572.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "c4b905d509a2c56d19617aad77365cbd04680a6ed7992743a6ee1f367ba91cff"
+    },
+    {
+      "location_id": "3573",
+      "location_name": "KOTA MALANG",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3573.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "98458bbc44f9c9f302c57342cc105cfea8e057fc1dfe31d7753bfc5892f00824"
+    },
+    {
+      "location_id": "3574",
+      "location_name": "KOTA PROBOLINGGO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3574.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "918aeb36a9dbd0245eb3d54b8d858de1e52d5c69abb9acaa56ea0e4d774918e0"
+    },
+    {
+      "location_id": "3575",
+      "location_name": "KOTA PASURUAN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3575.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "72e34debcf119067b1a4212023838c7fc413214aa265e372abf8a40d47acbc62"
+    },
+    {
+      "location_id": "3576",
+      "location_name": "KOTA MOJOKERTO",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3576.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "24e560f76f74d1dd633a8380f59bb80535472d054f5035adbbb50a05df65d7a8"
+    },
+    {
+      "location_id": "3577",
+      "location_name": "KOTA MADIUN",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3577.json",
+      "records": 365,
+      "bytes": 68254,
+      "sha256": "09c10a6cd460ade2b8c551df9b1c08d925e2424006e99ea598dc51b1e6d6ec65"
+    },
+    {
+      "location_id": "3578",
+      "location_name": "KOTA SURABAYA",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3578.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "248a50c2da3b28e8fd1d2dc854a6f302f07c13afcd8b06b2704f568d33d86bae"
+    },
+    {
+      "location_id": "3579",
+      "location_name": "KOTA BATU",
+      "province_id": "35",
+      "province_name": "JAWA TIMUR",
+      "file": "3579.json",
+      "records": 365,
+      "bytes": 68252,
+      "sha256": "6684a0e0475a3c9558207a5262bab49a887f5ec34251f8524136626774446701"
+    },
+    {
+      "location_id": "3601",
+      "location_name": "KABUPATEN PANDEGLANG",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3601.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "0d07eb2a788f444907f0a8c2cd8a7570ca6020cea020a54f9e20eb03406ca18f"
+    },
+    {
+      "location_id": "3602",
+      "location_name": "KABUPATEN LEBAK",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3602.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "b79c4cd4f7d9ec2b1ab5f82f6184089b4010ad4c1704357e3522ea30a51476d6"
+    },
+    {
+      "location_id": "3603",
+      "location_name": "KABUPATEN TANGERANG",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3603.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "ec6030173f3db48638f1a36fa3154998d011ddba41fd8392030fa1cbd863167b"
+    },
+    {
+      "location_id": "3604",
+      "location_name": "KABUPATEN SERANG",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3604.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "b6ebf1561365b5c6bcc53a0238aa23f68dafa66ba3f50d2661fbacbc177d3c1a"
+    },
+    {
+      "location_id": "3671",
+      "location_name": "KOTA TANGERANG",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3671.json",
+      "records": 365,
+      "bytes": 68253,
+      "sha256": "8681add90c19a3caa037a2ab5952fcff87494fe01a5864dcb5f632dd1dce0019"
+    },
+    {
+      "location_id": "3672",
+      "location_name": "KOTA CILEGON",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3672.json",
+      "records": 365,
+      "bytes": 68251,
+      "sha256": "00180390608f8230066d7c35fe1a7c2b916404b7d7a8403c5528cd7856f02b02"
+    },
+    {
+      "location_id": "3673",
+      "location_name": "KOTA SERANG",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3673.json",
+      "records": 365,
+      "bytes": 68250,
+      "sha256": "a0ba59c5371c3a71de93b7d58c2afc41fe71acda79b71772119905e9b32f5959"
+    },
+    {
+      "location_id": "3674",
+      "location_name": "KOTA TANGERANG SELATAN",
+      "province_id": "36",
+      "province_name": "BANTEN",
+      "file": "3674.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "409e31921df9117c39aeb3c3b0d51a91b16ba691fd730f8c1327afc708c77fdf"
+    },
+    {
+      "location_id": "5101",
+      "location_name": "KABUPATEN JEMBRANA",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5101.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "a627906b78e0ea1330200f744333aa22ba3a0fb89eb5095f9d76d3b11eb285d8"
+    },
+    {
+      "location_id": "5102",
+      "location_name": "KABUPATEN TABANAN",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5102.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "5b516639b80eadce499ecb60baaf1422583d839200ffcb469872b7c2ac3e0937"
+    },
+    {
+      "location_id": "5103",
+      "location_name": "KABUPATEN BADUNG",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5103.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "1793753f5e474a0404bebce81d7d7a547ce30c14336fa02d273b10dd8e58804b"
+    },
+    {
+      "location_id": "5104",
+      "location_name": "KABUPATEN GIANYAR",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5104.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "dcb0620cb9b3fc76b540093d7e01bd491e67b5eab8aa23c8b2be5acb4284fe0e"
+    },
+    {
+      "location_id": "5105",
+      "location_name": "KABUPATEN KLUNGKUNG",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5105.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "95c5fb3d581a4dba1518d9adca147a2f9adbcf33a9e78d9a1b77503360d23ec1"
+    },
+    {
+      "location_id": "5106",
+      "location_name": "KABUPATEN BANGLI",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5106.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "ed361618f9c1da53c17b6b04dc7327530a77d8cc53f550ef8e1339f117d11b6b"
+    },
+    {
+      "location_id": "5107",
+      "location_name": "KABUPATEN KARANGASEM",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5107.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "63a51f4fd6fd21a1720d3cb2dc46e9ccb8031fce68d4f91e01d949020d2ed31d"
+    },
+    {
+      "location_id": "5108",
+      "location_name": "KABUPATEN BULELENG",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5108.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "041caee9b2441eaec40b25010ccd7806314b7faddd75152d4f13b1b03568850f"
+    },
+    {
+      "location_id": "5171",
+      "location_name": "KOTA DENPASAR",
+      "province_id": "51",
+      "province_name": "BALI",
+      "file": "5171.json",
+      "records": 365,
+      "bytes": 68250,
+      "sha256": "55ca07db6a8f285d12c47dcf6cc72e7359980840a3db5f296d8429bb938fcc3d"
+    },
+    {
+      "location_id": "5201",
+      "location_name": "KABUPATEN LOMBOK BARAT",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5201.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "09cbd298892abc165a746fca633cb6ad598b84e7591262fcbdb507a64e62a0a6"
+    },
+    {
+      "location_id": "5202",
+      "location_name": "KABUPATEN LOMBOK TENGAH",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5202.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "b8fe6a91b2fdfcb2fbf252f909ea6ffd48c0235dd07637c3417e7b12e904fb7c"
+    },
+    {
+      "location_id": "5203",
+      "location_name": "KABUPATEN LOMBOK TIMUR",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5203.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "0e2332d507c1eaee6cdc49a84d5df1af1345c1a22a06da27cd97339151db3ec0"
+    },
+    {
+      "location_id": "5204",
+      "location_name": "KABUPATEN SUMBAWA",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5204.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "9b30604bfe84f4a4d99d53780b47adc545a115944275fbd88fe75d4b178d27e5"
+    },
+    {
+      "location_id": "5205",
+      "location_name": "KABUPATEN DOMPU",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5205.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "3ac8d7865fdfa9b0de4045590be1cbf743165ca0989bb795a035b3e783ed7943"
+    },
+    {
+      "location_id": "5206",
+      "location_name": "KABUPATEN BIMA",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5206.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "c0809121308069bd44f088787f0743a79403673f53a74247d58ff70eb1f78a98"
+    },
+    {
+      "location_id": "5207",
+      "location_name": "KABUPATEN SUMBAWA BARAT",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5207.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "5736ecd7c51a8b9540acdec2fa30d74e63dd2773b46b0a9940428ecce50bfc02"
+    },
+    {
+      "location_id": "5208",
+      "location_name": "KABUPATEN LOMBOK UTARA",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5208.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "8d4ff03ae53b8b871c0b1c77998907b242546739378d5356420ba78859732b06"
+    },
+    {
+      "location_id": "5271",
+      "location_name": "KOTA MATARAM",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5271.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "030c1d9a8662260dd959ddaba5469c804f518c3740e6870a9e0400e6cc4d16c3"
+    },
+    {
+      "location_id": "5272",
+      "location_name": "KOTA BIMA",
+      "province_id": "52",
+      "province_name": "NUSA TENGGARA BARAT",
+      "file": "5272.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "70247255eaaa13cf2b7794d5299708c32e0a9fdce216deab43276c8103296165"
+    },
+    {
+      "location_id": "5301",
+      "location_name": "KABUPATEN KUPANG",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5301.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "a4e5f388c9195fc687863f66c364b583e6709f6d2606c0793fb988ff50859db9"
+    },
+    {
+      "location_id": "5302",
+      "location_name": "KABUPATEN TIMOR TENGAH SELATAN",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5302.json",
+      "records": 365,
+      "bytes": 68285,
+      "sha256": "22164142929b4878200e611da095146fb69ff66578b95deec5f1596bbf2870af"
+    },
+    {
+      "location_id": "5303",
+      "location_name": "KABUPATEN TIMOR TENGAH UTARA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5303.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "7f3e28c6ec49b59c44fcb1a4c31e44bd8c35e6dd9e07b95373087cb993aede2a"
+    },
+    {
+      "location_id": "5304",
+      "location_name": "KABUPATEN BELU",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5304.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "28433e75600a7ef4b44608a0e9ec7b34e1dea9c6588b6d751caa269502edaed3"
+    },
+    {
+      "location_id": "5305",
+      "location_name": "KABUPATEN ALOR",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5305.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "0f563e66384940a800f170877f75cc0016f6680790fc5b34699fe8af9777ff46"
+    },
+    {
+      "location_id": "5306",
+      "location_name": "KABUPATEN FLORES TIMUR",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5306.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "29f98a47fede4da0287337c59fc6537be5b5143cde43e233f8be9aa811cd892c"
+    },
+    {
+      "location_id": "5307",
+      "location_name": "KABUPATEN SIKKA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5307.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "352f44f8ce16711e3b1ba34385626472d081c51b45a30a0abea2a95e88039203"
+    },
+    {
+      "location_id": "5308",
+      "location_name": "KABUPATEN ENDE",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5308.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "a4a042f2c781f5cc71fb26caeb98369702c3880bd9d4524ca555c88529450c1f"
+    },
+    {
+      "location_id": "5309",
+      "location_name": "KABUPATEN NGADA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5309.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "f1ad236077312dcc3f4138aa9cb7e549403b755b202eb8a4f4b7bfc99741b3cc"
+    },
+    {
+      "location_id": "5310",
+      "location_name": "KABUPATEN MANGGARAI",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5310.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "e99fd25dccf2bc54a07bbafcc3c76266c0bfcb8f4e34a99dd4ccd4718d4f8765"
+    },
+    {
+      "location_id": "5311",
+      "location_name": "KABUPATEN SUMBA TIMUR",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5311.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "c50b087c340e64272f136dc556e0794b0b7c1865711d829456b74aa0c93d2cca"
+    },
+    {
+      "location_id": "5312",
+      "location_name": "KABUPATEN SUMBA BARAT",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5312.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "d68135f8586fd3e59d1f1c32d826185a9a8b7704abfd71fa6e995bd05f538572"
+    },
+    {
+      "location_id": "5313",
+      "location_name": "KABUPATEN LEMBATA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5313.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "80ae1dbecb8829a4f07906965db0d0fc5db80d413191bbbc6813712b45394e75"
+    },
+    {
+      "location_id": "5314",
+      "location_name": "KABUPATEN ROTE NDAO",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5314.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "9df2b3a9f53dcb4af5e12cc2f8ef3a044e34ed92b7ba249d43382f7f3c4008cd"
+    },
+    {
+      "location_id": "5315",
+      "location_name": "KABUPATEN MANGGARAI BARAT",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5315.json",
+      "records": 365,
+      "bytes": 68280,
+      "sha256": "9c978104c54b6f37681aea4436d9f4bed4dbbbf4ab5006f0d9bf189bd51fa399"
+    },
+    {
+      "location_id": "5316",
+      "location_name": "KABUPATEN NAGEKEO",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5316.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "c665a0c740f69a4f3fe0e2d61505732a06fb56ef833359e3286d9ecd1700b695"
+    },
+    {
+      "location_id": "5317",
+      "location_name": "KABUPATEN SUMBA TENGAH",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5317.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "59079cacb4c654e73e5dd30343606543cf40565c78dffa57ce562fc7aefc4391"
+    },
+    {
+      "location_id": "5318",
+      "location_name": "KABUPATEN SUMBA BARAT DAYA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5318.json",
+      "records": 365,
+      "bytes": 68281,
+      "sha256": "53a12d1666da8b6db4c280c99ad5c71300ba4156d5a78e0ba818656d8587d9f5"
+    },
+    {
+      "location_id": "5319",
+      "location_name": "KABUPATEN MANGGARAI TIMUR",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5319.json",
+      "records": 365,
+      "bytes": 68280,
+      "sha256": "1235e1b94e599ca4f9bd90886ae1d6bca5ca49e52ff3963b957ba47eb6ee9c3b"
+    },
+    {
+      "location_id": "5320",
+      "location_name": "KABUPATEN SABU RAIJUA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5320.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "d7a2aad13e7152fc3d9ae92556a976684ddb0257e4263273f34f4cbed8841f27"
+    },
+    {
+      "location_id": "5321",
+      "location_name": "KABUPATEN MALAKA",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5321.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "3dd162fdcd995475f587cb6bd300f7867a2a94787d8bb46ce60e0f41d305f0c7"
+    },
+    {
+      "location_id": "5371",
+      "location_name": "KOTA KUPANG",
+      "province_id": "53",
+      "province_name": "NUSA TENGGARA TIMUR",
+      "file": "5371.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "f835db1d893fd4b3a08ce987c4f809de4b7dd4585c65dad74876dc29d0f7d10d"
+    },
+    {
+      "location_id": "6101",
+      "location_name": "KABUPATEN SAMBAS",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6101.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "0d435ee807ebd1706b2a35d5db672c8abbc430180722e72c05372dfacbc0380f"
+    },
+    {
+      "location_id": "6102",
+      "location_name": "KABUPATEN MEMPAWAH",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6102.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "9b5274e25355d8bef52fec08add37bf383007aeb93180319e9baac912425c4d2"
+    },
+    {
+      "location_id": "6103",
+      "location_name": "KABUPATEN SANGGAU",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6103.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "60d27b9c738b54323f400e5b803c167a249092de000b820b3ac1a795e9738444"
+    },
+    {
+      "location_id": "6104",
+      "location_name": "KABUPATEN KETAPANG",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6104.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "fa9a1a9641e4989a2ae67414c0f240783b4b1a0a027695c5090efcc302c1e396"
+    },
+    {
+      "location_id": "6105",
+      "location_name": "KABUPATEN SINTANG",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6105.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "bf0acab1209dc653e8252c26457b5085a2d29c894c0b16baab27dc0cf458a356"
+    },
+    {
+      "location_id": "6106",
+      "location_name": "KABUPATEN KAPUAS HULU",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6106.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "ea4ef23e8d0ed6219342f6518821c5e926bc7303c72d2bfcbe42bffd73646512"
+    },
+    {
+      "location_id": "6107",
+      "location_name": "KABUPATEN BENGKAYANG",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6107.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "8dc0ecab1b9aa69082779f9dcc0cc4a94963490db313c7f6fc62a23a7ba02547"
+    },
+    {
+      "location_id": "6108",
+      "location_name": "KABUPATEN LANDAK",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6108.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "b2b6fdd96da98f443ebb4217a23e0996f1ddaddaef1b4e7b118c33786664bd5b"
+    },
+    {
+      "location_id": "6109",
+      "location_name": "KABUPATEN SEKADAU",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6109.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "c2adeee948c8bb188db1349bda66696759024306ff79830bb836499d0f69fdf7"
+    },
+    {
+      "location_id": "6110",
+      "location_name": "KABUPATEN MELAWI",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6110.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "01d62fa478f4a868cb11f025d7851941dc7840c16d24d1e61137fe08b1389b2d"
+    },
+    {
+      "location_id": "6111",
+      "location_name": "KABUPATEN KAYONG UTARA",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6111.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "cfa9791620a0cc69e9e94dfa0725e72684414b21fcd2e8cb3f6caf82142b2e73"
+    },
+    {
+      "location_id": "6112",
+      "location_name": "KABUPATEN KUBU RAYA",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6112.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "96bce42c8c6509e4956cfeab0aa2cada9625ee579dcd04714e33692414c6cfe5"
+    },
+    {
+      "location_id": "6171",
+      "location_name": "KOTA PONTIANAK",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6171.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "899edb3e621ec37388b2674720e8c68e96b54b033b715af73c24c0ab6f70e49c"
+    },
+    {
+      "location_id": "6172",
+      "location_name": "KOTA SINGKAWANG",
+      "province_id": "61",
+      "province_name": "KALIMANTAN BARAT",
+      "file": "6172.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "4b30be63e1201c18ad0af1abafcb9c8aca38cc776463c8e76f5eb46d51414764"
+    },
+    {
+      "location_id": "6201",
+      "location_name": "KABUPATEN KOTAWARINGIN BARAT",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6201.json",
+      "records": 365,
+      "bytes": 68281,
+      "sha256": "2b1634a0b68535c90488da13f9abc2d75a67c91a5575142866d2b9bc3be309cd"
+    },
+    {
+      "location_id": "6202",
+      "location_name": "KABUPATEN KOTAWARINGIN TIMUR",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6202.json",
+      "records": 365,
+      "bytes": 68281,
+      "sha256": "653a2047b84e9c65c48a23371feea73db0055f8d2d396105f8953d9a98197c93"
+    },
+    {
+      "location_id": "6203",
+      "location_name": "KABUPATEN KAPUAS",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6203.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "d7c940c837dd61a11c02225e5585a9d63fd3c2f4850aacaf9c3084b35cf08e18"
+    },
+    {
+      "location_id": "6204",
+      "location_name": "KABUPATEN BARITO SELATAN",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6204.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "e9b810adf42d7db94656a4cd7fa6e2d56d99977374e3ce302e6e0e9b842cb41a"
+    },
+    {
+      "location_id": "6205",
+      "location_name": "KABUPATEN BARITO UTARA",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6205.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "ca53ebfbe2c1132276603c5e5bc79a2fecafaf5baef49ef86c7792577357d22b"
+    },
+    {
+      "location_id": "6206",
+      "location_name": "KABUPATEN KATINGAN",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6206.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "1e4cfea866009e7469983da52ee9a422208ad6c297f2c8f2aff1bec0f8f33382"
+    },
+    {
+      "location_id": "6207",
+      "location_name": "KABUPATEN SERUYAN",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6207.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "347f4a18ec70646cf3b2039c2956e561e169d77100fe19799db63f4501855e77"
+    },
+    {
+      "location_id": "6208",
+      "location_name": "KABUPATEN SUKAMARA",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6208.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "f35eb1173121bedd24a83c49be8de846ab55f28224050c31754f3628642f56b5"
+    },
+    {
+      "location_id": "6209",
+      "location_name": "KABUPATEN LAMANDAU",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6209.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "e0a3250cf5e6905452dc0509adbdefb065c68c3945d7cb9a8f490e5b70c55e46"
+    },
+    {
+      "location_id": "6210",
+      "location_name": "KABUPATEN GUNUNG MAS",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6210.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "4358110fa160b3f677b0194fe9c4839c49f4f962cba2ebd00e5019cff22c5ea7"
+    },
+    {
+      "location_id": "6211",
+      "location_name": "KABUPATEN PULANG PISAU",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6211.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "cf700acf39828dbd8488ad9fbbe8445389714a2bde20fadabb6fd45485b89582"
+    },
+    {
+      "location_id": "6212",
+      "location_name": "KABUPATEN MURUNG RAYA",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6212.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "42451a03fd6af1d9e80c4e986e44934323ea504b4a8f5763c9873f420df54d43"
+    },
+    {
+      "location_id": "6213",
+      "location_name": "KABUPATEN BARITO TIMUR",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6213.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "ec944e4bad1b7dba94f07715eb0d8ebdcb331f81abd5d669b9aaad6bd1ee3891"
+    },
+    {
+      "location_id": "6271",
+      "location_name": "KOTA PALANGKARAYA",
+      "province_id": "62",
+      "province_name": "KALIMANTAN TENGAH",
+      "file": "6271.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "98c967f272c21ff6f606dce1b241af771b6f8686b4916953f221b41ccf9af3ff"
+    },
+    {
+      "location_id": "6301",
+      "location_name": "KABUPATEN TANAH LAUT",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6301.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "c2010f76fbc51d93fa26c418a1e7e9ff0262fed221426b3e9f0d78b7a7fc01d1"
+    },
+    {
+      "location_id": "6302",
+      "location_name": "KABUPATEN KOTABARU",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6302.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "646c205c1437a1dafac8047bfd071bd408623012c18499b5a609fd5c3f95d199"
+    },
+    {
+      "location_id": "6303",
+      "location_name": "KABUPATEN BANJAR",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6303.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "36c8bc61ea6c663e01a0ff0b2652dc9dfdbd6789dde98299f9f40cf64b90c4a7"
+    },
+    {
+      "location_id": "6304",
+      "location_name": "KABUPATEN BARITO KUALA",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6304.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "daaa0d6d5dd37be52a5e74b8df0bde2abb94efe776403fa7e4b8ece604d249ef"
+    },
+    {
+      "location_id": "6305",
+      "location_name": "KABUPATEN TAPIN",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6305.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "6d3e8393dc7ccd75d56d93ea0aaa4373c87d27dcc608a272fd1b99a3d3146df9"
+    },
+    {
+      "location_id": "6306",
+      "location_name": "KABUPATEN HULU SUNGAI SELATAN",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6306.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "3b0c42c24cbeeac1814c4ef8e58dc26683b7a1d1caed4c717d78124ce6cb4389"
+    },
+    {
+      "location_id": "6307",
+      "location_name": "KABUPATEN HULU SUNGAI TENGAH",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6307.json",
+      "records": 365,
+      "bytes": 68282,
+      "sha256": "e21d02c0d126e17be1098e9a81041e05cca75a20d09644124277ffa0286619ca"
+    },
+    {
+      "location_id": "6308",
+      "location_name": "KABUPATEN HULU SUNGAI UTARA",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6308.json",
+      "records": 365,
+      "bytes": 68281,
+      "sha256": "bbba344568789cb067d3f626f8453a6f69a2502c2f0dd2dcff779d821a70ae34"
+    },
+    {
+      "location_id": "6309",
+      "location_name": "KABUPATEN TABALONG",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6309.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "13bb69d542675d2e84876312850bec74341fa874584ec23e5db494f3c8b2547c"
+    },
+    {
+      "location_id": "6310",
+      "location_name": "KABUPATEN TANAH BUMBU",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6310.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "c8dbc07aec98b41446573b3cc3a1109b25260245d044de2d5412ff6cfff6cde8"
+    },
+    {
+      "location_id": "6311",
+      "location_name": "KABUPATEN BALANGAN",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6311.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "2e1608c56d1174b4cd4148988733030805bc65a7b38395bb6968559a517d155c"
+    },
+    {
+      "location_id": "6371",
+      "location_name": "KOTA BANJARMASIN",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6371.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "797aef3608becbbe44c7085c1190c8ff6a57295bc832ed7b39bdd4db63d849e2"
+    },
+    {
+      "location_id": "6372",
+      "location_name": "KOTA BANJARBARU",
+      "province_id": "63",
+      "province_name": "KALIMANTAN SELATAN",
+      "file": "6372.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "0c55e9e62059fc291916c24e4be4d9978d353a68e7416512d33ed467efebb15e"
+    },
+    {
+      "location_id": "6401",
+      "location_name": "KABUPATEN PASER",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6401.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "56d7e5d2dbcb4c309160ad211cc6d6e829b93252f925c64062e24c0cc3622701"
+    },
+    {
+      "location_id": "6402",
+      "location_name": "KABUPATEN KUTAI KARTANEGARA",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6402.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "58d50a60f862c18b01426407c151afb986333bddcba2cd16dcd3e275c97f49c0"
+    },
+    {
+      "location_id": "6403",
+      "location_name": "KABUPATEN BERAU",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6403.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "b34f667e561d54b756cfd2be514f7b3f539f6d9cb3ab237919f00bbd894ac1b0"
+    },
+    {
+      "location_id": "6407",
+      "location_name": "KABUPATEN KUTAI BARAT",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6407.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "08de2315c0d32d8f9d530dad74c2f2e67292bde4132ad8360d2af367fa076bb0"
+    },
+    {
+      "location_id": "6408",
+      "location_name": "KABUPATEN KUTAI TIMUR",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6408.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "0ca9a2e3564ea34ada1b2227c544039f615ddc7b368029d8b7ec96b7f3772f80"
+    },
+    {
+      "location_id": "6409",
+      "location_name": "KABUPATEN PENAJAM PASER UTARA",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6409.json",
+      "records": 365,
+      "bytes": 68281,
+      "sha256": "07c8e79aecd8c9d5a4d9f1464c90356edfce3e15b0df420103c1712712a9daf1"
+    },
+    {
+      "location_id": "6411",
+      "location_name": "KABUPATEN MAHAKAM ULU",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6411.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "6093346e7c998a517ad5b63f89d193c34733205dbb40a31a6129d5138daed0d2"
+    },
+    {
+      "location_id": "6471",
+      "location_name": "KOTA BALIKPAPAN",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6471.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "5c3e6b780cc652cf73e700fe8ab9c79ed2af1384d765532675c44f11b8340a98"
+    },
+    {
+      "location_id": "6472",
+      "location_name": "KOTA SAMARINDA",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6472.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "a379d8551b8758e7a81141f6ff157259b4343b7785ddd8bf0afd319942c0db73"
+    },
+    {
+      "location_id": "6474",
+      "location_name": "KOTA BONTANG",
+      "province_id": "64",
+      "province_name": "KALIMANTAN TIMUR",
+      "file": "6474.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "1892e06197191ec3366cf73f780bf857c22d39f5b723321294b2a58ed2065493"
+    },
+    {
+      "location_id": "6501",
+      "location_name": "KABUPATEN BULUNGAN",
+      "province_id": "65",
+      "province_name": "KALIMANTAN UTARA",
+      "file": "6501.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "f23444e5870a0d59ffa556aaae02541146113e5cbbc9f4a72191296e05ea8437"
+    },
+    {
+      "location_id": "6502",
+      "location_name": "KABUPATEN MALINAU",
+      "province_id": "65",
+      "province_name": "KALIMANTAN UTARA",
+      "file": "6502.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "9ff1b4c2f8bc83fa57b47fa10a3ed22b64a75aa41e4c064e256e9d0dad43360d"
+    },
+    {
+      "location_id": "6503",
+      "location_name": "KABUPATEN NUNUKAN",
+      "province_id": "65",
+      "province_name": "KALIMANTAN UTARA",
+      "file": "6503.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "59db77f214ff3def34fad040290919bc1b0b7a10fa1b71487a89d3b7761da463"
+    },
+    {
+      "location_id": "6504",
+      "location_name": "KABUPATEN TANA TIDUNG",
+      "province_id": "65",
+      "province_name": "KALIMANTAN UTARA",
+      "file": "6504.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "756a9f9490a7e803f749ba11e24bf15d85c9f405879a3a95626a04aa5bc37b4e"
+    },
+    {
+      "location_id": "6571",
+      "location_name": "KOTA TARAKAN",
+      "province_id": "65",
+      "province_name": "KALIMANTAN UTARA",
+      "file": "6571.json",
+      "records": 365,
+      "bytes": 68261,
+      "sha256": "7e8ff99e789db7995368b3e4fe09676561657f5ca3208957a963902499592521"
+    },
+    {
+      "location_id": "7101",
+      "location_name": "KABUPATEN BOLAANG MONGONDOW",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7101.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "578c07a1ee7b5d64b8307fc1a6ce0229e938afafc942712b69bd25c5a5b9f1fb"
+    },
+    {
+      "location_id": "7102",
+      "location_name": "KABUPATEN MINAHASA",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7102.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "136f64a5b292847a4b57129f05b6b61408a5c65cd1bcdb4c5e2955dd92f9ea9d"
+    },
+    {
+      "location_id": "7103",
+      "location_name": "KABUPATEN KEPULAUAN SANGIHE",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7103.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "234e5933d0b55eb5428aef2f863e917968d0c9e079daf81e665933efbd19140c"
+    },
+    {
+      "location_id": "7104",
+      "location_name": "KABUPATEN KEPULAUAN TALAUD",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7104.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "caf938b1abb423e7c06b3d1758ee57f63d66f35b9c563bd168cd79f21ca79552"
+    },
+    {
+      "location_id": "7105",
+      "location_name": "KABUPATEN MINAHASA SELATAN",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7105.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "ebf84a98e312a78cacffba31a7120fce2dcdf70f6a748c50f6813a455379fb75"
+    },
+    {
+      "location_id": "7106",
+      "location_name": "KABUPATEN MINAHASA UTARA",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7106.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "4106a2c08c76ca93e7dc1ca88003217212d9313e316c3041484400e4ed681de7"
+    },
+    {
+      "location_id": "7107",
+      "location_name": "KABUPATEN MINAHASA TENGGARA",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7107.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "12da92d9cb90c5d5837cf50b4e4124a9c6d65e7fc77513235a2d8af80f03a1f5"
+    },
+    {
+      "location_id": "7108",
+      "location_name": "KABUPATEN BOLAANG MONGONDOW UTARA",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7108.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "f11b7a5ec040e5aabfc70f042b1d29b3d82e8bd358b3551e1073c64ef6d12e0e"
+    },
+    {
+      "location_id": "7109",
+      "location_name": "KABUPATEN KEP. SIAU TAGULANDANG BIARO",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7109.json",
+      "records": 365,
+      "bytes": 68287,
+      "sha256": "e9d6fee6b75542cca2bc678be1b4aaa22527af9ad75ec4ee019b8cbcc3f6899b"
+    },
+    {
+      "location_id": "7110",
+      "location_name": "KABUPATEN BOLAANG MONGONDOW TIMUR",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7110.json",
+      "records": 365,
+      "bytes": 68283,
+      "sha256": "8744b887676589ea0d58e0de8c3c8dac4911182c83099a588fbde6ce6ad12c82"
+    },
+    {
+      "location_id": "7111",
+      "location_name": "KABUPATEN BOLAANG MONGONDOW SELATAN",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7111.json",
+      "records": 365,
+      "bytes": 68285,
+      "sha256": "e9997a9164b2aba95ac6a49e0f35dc699d7050f0a24e05a3b3e077b2ce0ff56a"
+    },
+    {
+      "location_id": "7171",
+      "location_name": "KOTA MANADO",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7171.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "04f622d0c743cfb5c296da939692805daf67ebece4d5b307bae70f6809c7e203"
+    },
+    {
+      "location_id": "7172",
+      "location_name": "KOTA BITUNG",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7172.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "8ba61dee49cd3ec5476e5f999d0e76b7a8ee954761b58bca498fd89779924c65"
+    },
+    {
+      "location_id": "7173",
+      "location_name": "KOTA TOMOHON",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7173.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "0b5f8703e905b6afa6d2dcc9d8b948869be64f99b1e2fa3099a71fe19e341505"
+    },
+    {
+      "location_id": "7174",
+      "location_name": "KOTA KOTAMOBAGU",
+      "province_id": "71",
+      "province_name": "SULAWESI UTARA",
+      "file": "7174.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "e8f90ca852e8217cc1ebe2e169ff883341c38b800bd0b36f54de326e0e108f70"
+    },
+    {
+      "location_id": "7201",
+      "location_name": "KABUPATEN BANGGAI",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7201.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "0e1756ca0b8c220e52ae9f6483aae0d66cefe65e0e4b525afa18f4083ff015dc"
+    },
+    {
+      "location_id": "7202",
+      "location_name": "KABUPATEN POSO",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7202.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "3ccf336e47c46db8f9205dcd1d4604f293f9e97c905fb2136798ef12af5d8b9e"
+    },
+    {
+      "location_id": "7203",
+      "location_name": "KABUPATEN DONGGALA",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7203.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "6340f38e76920051cb146b491fd0af6627a73a00839bfd22503d9ec07e535661"
+    },
+    {
+      "location_id": "7204",
+      "location_name": "KABUPATEN TOLI-TOLI",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7204.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "4f4e33b326a8baa4d516f95b4c129ea0150126d19e4442ff4667b32f0b6647e9"
+    },
+    {
+      "location_id": "7205",
+      "location_name": "KABUPATEN BUOL",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7205.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "afa56937a286fcf6fd840cf8f4f8cd8bf1ec121d9c7fcaf40b4d049b10b0f534"
+    },
+    {
+      "location_id": "7206",
+      "location_name": "KABUPATEN MOROWALI",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7206.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "dfee7868a03de881de063328be41a0b853c972173f7d66420a757c59ebb8b1b1"
+    },
+    {
+      "location_id": "7207",
+      "location_name": "KABUPATEN BANGGAI KEPULAUAN",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7207.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "b7b4dc604eca8224b03c491eb8f1bcd829bcf9128b200c50fc0191cff01ae735"
+    },
+    {
+      "location_id": "7208",
+      "location_name": "KABUPATEN PARIGI MOUTONG",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7208.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "417f40e722705acf3e76301255686cef5dc532169e1830f909ef6cef89a714dd"
+    },
+    {
+      "location_id": "7209",
+      "location_name": "KABUPATEN TOJO UNA UNA",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7209.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "c13cb0107e5ffaffc1eb2c3b3cfb2417731cc71f014dbe7f4227c283679b790a"
+    },
+    {
+      "location_id": "7210",
+      "location_name": "KABUPATEN SIGI",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7210.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "fa6935c71ee87cc391c98021f82d66bbc39e3751b2bea9b4956d4cc233c9767c"
+    },
+    {
+      "location_id": "7211",
+      "location_name": "KABUPATEN BANGGAI LAUT",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7211.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "7eb68f8816d33039b945eb90bea2dbaed353e052f9f16edeeb169264960c92b7"
+    },
+    {
+      "location_id": "7212",
+      "location_name": "KABUPATEN MOROWALI UTARA",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7212.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "cd94a5f91eb365825ed1c0161bf7ec7d8eb150166e26af2e7587137119dcfb38"
+    },
+    {
+      "location_id": "7271",
+      "location_name": "KOTA PALU",
+      "province_id": "72",
+      "province_name": "SULAWESI TENGAH",
+      "file": "7271.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "443d484a0285a3ecfc6de53afc16cab04411471426e974f60804101f5425b723"
+    },
+    {
+      "location_id": "7301",
+      "location_name": "KABUPATEN KEPULAUAN SELAYAR",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7301.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "0a491e8bf596d6b45e45e85cc42acd906b686f0002dce1abb9b55cca767f017a"
+    },
+    {
+      "location_id": "7302",
+      "location_name": "KABUPATEN BULUKUMBA",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7302.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "fc31d9f69d109db7f357a935c44781be2e7ee169a5710f1c102bf1ec2c19c6c1"
+    },
+    {
+      "location_id": "7303",
+      "location_name": "KABUPATEN BANTAENG",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7303.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "3361f817bb5745a8fe5ddbc8ba15e569a4e6045472d6f8baaf8584fd3d45793c"
+    },
+    {
+      "location_id": "7304",
+      "location_name": "KABUPATEN JENEPONTO",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7304.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "ab36507256c9ce6126b408a089df254d34fdc08dabc29580abb0006a728947d8"
+    },
+    {
+      "location_id": "7305",
+      "location_name": "KABUPATEN TAKALAR",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7305.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "2b5159fed8dc5c0ad5d5d8229d4b6ab0589634c58f30a6ace9ea6cfa5bc8f868"
+    },
+    {
+      "location_id": "7306",
+      "location_name": "KABUPATEN GOWA",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7306.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "95f3350a1d2f0e1154992f4da3db9dac18d1cca22ef82ad7ce0fe8a7f985d80a"
+    },
+    {
+      "location_id": "7307",
+      "location_name": "KABUPATEN SINJAI",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7307.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "c48240aca6fa91eabd28b590e2069a8264d4f18ff761990dbf4da680e5faed71"
+    },
+    {
+      "location_id": "7308",
+      "location_name": "KABUPATEN BONE",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7308.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "c2c9126cc8d9718c954979fe4a6deb501670e65bb906a203f49162e3cd0deb90"
+    },
+    {
+      "location_id": "7309",
+      "location_name": "KABUPATEN MAROS",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7309.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "cdb9dc316b526a8c8010702fb3da32f7ee5c5ca4bf244773cbec7681087ccfab"
+    },
+    {
+      "location_id": "7310",
+      "location_name": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7310.json",
+      "records": 365,
+      "bytes": 68286,
+      "sha256": "a51d587ad21395c375786fe0e08ab63c425df819b610d14ad5b86ba37685576d"
+    },
+    {
+      "location_id": "7311",
+      "location_name": "KABUPATEN BARRU",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7311.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "ef745b92c49a62ec3df6a67dc9d2ca1d11ddce5faeeb2d60ed2200b34f41b968"
+    },
+    {
+      "location_id": "7312",
+      "location_name": "KABUPATEN SOPPENG",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7312.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "da25a2f9d94881f4f3dc5f5d281736b3461339dd9e215f9de2dcb2994645a7ba"
+    },
+    {
+      "location_id": "7313",
+      "location_name": "KABUPATEN WAJO",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7313.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "d5023a16bb3ed007e113aa65f12d3edde56941d9f5d03364096f322f2adbeaca"
+    },
+    {
+      "location_id": "7314",
+      "location_name": "KABUPATEN SIDENRENG RAPPANG",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7314.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "ce0899768e0fff4ce0b80f87c259b59ca4789b066491ecb518c61db7f3eb42b9"
+    },
+    {
+      "location_id": "7315",
+      "location_name": "KABUPATEN PINRANG",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7315.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "18b22b524a28c7eca5ab2c77a56ec952c6f3b983fc3cf4595df75cf56ef2259d"
+    },
+    {
+      "location_id": "7316",
+      "location_name": "KABUPATEN ENREKANG",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7316.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "475bc38c882bc9e5b2b7c53e2e290fda172e0ad28acdcfe193ecf7186be3a335"
+    },
+    {
+      "location_id": "7317",
+      "location_name": "KABUPATEN LUWU",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7317.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "f49f43e4fe21b980b9a2ac8f9047521255de92a2789ca8a2690daf31ef98acc7"
+    },
+    {
+      "location_id": "7318",
+      "location_name": "KABUPATEN TANA TORAJA",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7318.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "d79cf1d45a7eb788a2c400f1a45f955fa431b45f2853a55ed710ca7e152380c3"
+    },
+    {
+      "location_id": "7322",
+      "location_name": "KABUPATEN LUWU UTARA",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7322.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "c988957c7938ef808ac39d4ca3c6ea6469ae5fa11b64c4b2ee781de901c86036"
+    },
+    {
+      "location_id": "7324",
+      "location_name": "KABUPATEN LUWU TIMUR",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7324.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "31b83e8a237c830688bbf216d9e80ef59ee9249e2dd3ada47a2caa73a53a116f"
+    },
+    {
+      "location_id": "7326",
+      "location_name": "KABUPATEN TORAJA UTARA",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7326.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "05c8b9fff758eab8842429595cc4d5f3979bf5aaec8ed897fa8893e535c943eb"
+    },
+    {
+      "location_id": "7371",
+      "location_name": "KOTA MAKASSAR",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7371.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "68f869f07fc0f5cf0a6d52af9acf006a98cfbbe96f6b030cf155486b831dd580"
+    },
+    {
+      "location_id": "7372",
+      "location_name": "KOTA PAREPARE",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7372.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "ebbeeed10d6117ade7ea33cd2aad83598b3a0b015e8f1266b025afb30ac2bd25"
+    },
+    {
+      "location_id": "7373",
+      "location_name": "KOTA PALOPO",
+      "province_id": "73",
+      "province_name": "SULAWESI SELATAN",
+      "file": "7373.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "462c0612e7fd168ca24dfccb6db23e2b15fed20286d7fd335ef480c1ed19d876"
+    },
+    {
+      "location_id": "7401",
+      "location_name": "KABUPATEN KOLAKA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7401.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "541f9040245838441b1d89be486f276986bfe54ba5255bcecba49344e59493fc"
+    },
+    {
+      "location_id": "7402",
+      "location_name": "KABUPATEN KONAWE",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7402.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "4f469533733accdb8157eea6c740c92696a3ad3dd61e9da9cf4a4277162f8346"
+    },
+    {
+      "location_id": "7403",
+      "location_name": "KABUPATEN MUNA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7403.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "d271d68b84f3cde147978f3da73f97df95b2ebb691922779349ca324109014e3"
+    },
+    {
+      "location_id": "7404",
+      "location_name": "KABUPATEN BUTON",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7404.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "fde00627c44a93076437d87bb51b6eec07df77f516657949d4f6918823a9ac74"
+    },
+    {
+      "location_id": "7405",
+      "location_name": "KABUPATEN KONAWE SELATAN",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7405.json",
+      "records": 365,
+      "bytes": 68277,
+      "sha256": "12d1381173a50b055156765a1a3cc4477dae231a36dca0db21080ec8d9568af1"
+    },
+    {
+      "location_id": "7406",
+      "location_name": "KABUPATEN BOMBANA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7406.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "6f06598c4da088c5cd2041bbfb858aa093f237307c5571d2d2bb29346eab5f85"
+    },
+    {
+      "location_id": "7407",
+      "location_name": "KABUPATEN WAKATOBI",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7407.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "c3d4ca540b2aa0e804b2312c3125e2ffbc3836cd0debb461252fd349d1d4dbbc"
+    },
+    {
+      "location_id": "7408",
+      "location_name": "KABUPATEN KOLAKA UTARA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7408.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "cc221ddf892a6d8d9d605fd4567dc41420c66c3692808d864dd9ac3f6c47e509"
+    },
+    {
+      "location_id": "7409",
+      "location_name": "KABUPATEN KONAWE UTARA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7409.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "ee68e4c7a9f2977c6742666fcdd707a708fca3bc5906b9136a25143803270440"
+    },
+    {
+      "location_id": "7410",
+      "location_name": "KABUPATEN BUTON UTARA",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7410.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "a5d334e6c7a2a53fb0ef0783e046854a13b0a1ac0a9aeccdd6af7446d648792e"
+    },
+    {
+      "location_id": "7411",
+      "location_name": "KABUPATEN KOLAKA TIMUR",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7411.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "8a71a9f53e6cc537009beaa5f5e51d8cbafd4d9c7b27a75e502a6a234fe2ba0d"
+    },
+    {
+      "location_id": "7412",
+      "location_name": "KABUPATEN KONAWE KEPULAUAN",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7412.json",
+      "records": 365,
+      "bytes": 68279,
+      "sha256": "b9f2bd5673fa9bc08fc366529097ef20309a36f2622f0619d31ee24507ef0e45"
+    },
+    {
+      "location_id": "7413",
+      "location_name": "KABUPATEN MUNA BARAT",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7413.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "edebe45432418e19f65aa4c3f7cc296dbcbfef6fdb99fde4ae877c2198b39619"
+    },
+    {
+      "location_id": "7414",
+      "location_name": "KABUPATEN BUTON TENGAH",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7414.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "79e8315ad08e0eca7b41f29d8914f3a8ced760ff56b3cdab0fdeb97fca0f32c9"
+    },
+    {
+      "location_id": "7415",
+      "location_name": "KABUPATEN BUTON SELATAN",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7415.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "6605514e324e63b3e6a7aa8a440cdf0879c10ec042a0aa574b1a00f8381b56ac"
+    },
+    {
+      "location_id": "7471",
+      "location_name": "KOTA KENDARI",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7471.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "eafed7f7cd3a4131f37da917413c281c1328af2b685fd6f60ff76a26ae65811e"
+    },
+    {
+      "location_id": "7472",
+      "location_name": "KOTA BAU BAU",
+      "province_id": "74",
+      "province_name": "SULAWESI TENGGARA",
+      "file": "7472.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "0af92910df157306117599883cb18779d30523937aa9db8ecd1abe535bbdcc2b"
+    },
+    {
+      "location_id": "7501",
+      "location_name": "KABUPATEN GORONTALO",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7501.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "edb9e9dfa24dd9e5e33379f8e3284b236732ce0c1fc9bd532355bab3753250bc"
+    },
+    {
+      "location_id": "7502",
+      "location_name": "KABUPATEN BOALEMO",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7502.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "263175e929ae8445b2aa939e502e503d84a1b1f891a192a1b47a7e7980ba5872"
+    },
+    {
+      "location_id": "7503",
+      "location_name": "KABUPATEN BONE BOLANGO",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7503.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "8f127bff9b5f6488b158647324f746a080ddf596f86f2b151d96b81a712aa6b0"
+    },
+    {
+      "location_id": "7504",
+      "location_name": "KABUPATEN POHUWATO",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7504.json",
+      "records": 365,
+      "bytes": 68263,
+      "sha256": "f30d2b86a55599e905fe2eecbf2936f1d8e576802927aee76025e89e43dcd99b"
+    },
+    {
+      "location_id": "7505",
+      "location_name": "KABUPATEN GORONTALO UTARA",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7505.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "b41138dd702cb01bf4d780dd3435a6cb1e559f9e187165ae2ee205cf55ed9223"
+    },
+    {
+      "location_id": "7571",
+      "location_name": "KOTA GORONTALO",
+      "province_id": "75",
+      "province_name": "GORONTALO",
+      "file": "7571.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "37f85320ab0014f0bbabe81176382209ead793335c7ac3dfb1c684b6db48d820"
+    },
+    {
+      "location_id": "7601",
+      "location_name": "KABUPATEN PASANGKAYU",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7601.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "b157ca5ae7c70109eb3bbcd763029746f93cdd9131df1a7f1dd5c568b34da422"
+    },
+    {
+      "location_id": "7602",
+      "location_name": "KABUPATEN MAMUJU",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7602.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "52a228aa6ec0bbb9457a433af4524dac0797822337d784525db866a75004cf84"
+    },
+    {
+      "location_id": "7603",
+      "location_name": "KABUPATEN MAMASA",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7603.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "e016984e4290dac3808a3cdf83edbabf2128a2dfa4ea2ab30143cfc4b413b204"
+    },
+    {
+      "location_id": "7604",
+      "location_name": "KABUPATEN POLEWALI MANDAR",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7604.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "61fdc1a5b37d47a2d36b3c62007c3a22697aa9039e631e53b875913aef7fb2fd"
+    },
+    {
+      "location_id": "7605",
+      "location_name": "KABUPATEN MAJENE",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7605.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "517fac6f434ba1b707225f2693edcaf9efae89854087b2ff22c2a0edf2c4bdfb"
+    },
+    {
+      "location_id": "7606",
+      "location_name": "KABUPATEN MAMUJU TENGAH",
+      "province_id": "76",
+      "province_name": "SULAWESI BARAT",
+      "file": "7606.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "30936c0cc205e3bc4137d7a4a31dfd6113e89ddd03412eafa3bdfc6b5660c6ec"
+    },
+    {
+      "location_id": "8101",
+      "location_name": "KABUPATEN MALUKU TENGAH",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8101.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "f3d5903a19b8e3ac32285e6b8651c6a062a06f36b0b05da63ff3ce5e06c46c13"
+    },
+    {
+      "location_id": "8102",
+      "location_name": "KABUPATEN MALUKU TENGGARA",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8102.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "d998bb266aa08d868b8fab350998a57b8e4722fe61283236c6eaf4e4b6916829"
+    },
+    {
+      "location_id": "8103",
+      "location_name": "KABUPATEN KEPULAUAN TANIMBAR",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8103.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "b3a8d5a80ed2f99f4bf1de412ecee061047effa4bd69a0b7d292f23a71c06eeb"
+    },
+    {
+      "location_id": "8104",
+      "location_name": "KABUPATEN BURU",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8104.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "6cda2e7f6787862a2c07f333f61580a56af96a196d1bd35f3820a566447da1d0"
+    },
+    {
+      "location_id": "8105",
+      "location_name": "KABUPATEN SERAM BAGIAN TIMUR",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8105.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "f26f657222bc07c8921e524dcca46fbc8f9ad5819fe727643d91d2766d8dc75a"
+    },
+    {
+      "location_id": "8106",
+      "location_name": "KABUPATEN SERAM BAGIAN BARAT",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8106.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "a3fda603932b2c0bcb73bcb2df6cb1614bce1b64d0ad625270edc023e814db73"
+    },
+    {
+      "location_id": "8107",
+      "location_name": "KABUPATEN KEPULAUAN ARU",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8107.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "d099abc36ee437456198bb2d51ebfdb7d5054a87799266c6928acd74a63eeb2d"
+    },
+    {
+      "location_id": "8108",
+      "location_name": "KABUPATEN MALUKU BARAT DAYA",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8108.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "4777fca350929eb861a17491ba9e60d391d026fdb7afb10e55616d6842306ecb"
+    },
+    {
+      "location_id": "8109",
+      "location_name": "KABUPATEN BURU SELATAN",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8109.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "280cd642210dfa38f594ee012de37245166f9bb12dbd3b94fb530757b2141f4c"
+    },
+    {
+      "location_id": "8171",
+      "location_name": "KOTA AMBON",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8171.json",
+      "records": 365,
+      "bytes": 68249,
+      "sha256": "024787c3bd4a76229f46957507e2845f7749217000977204963e33de731d0f96"
+    },
+    {
+      "location_id": "8172",
+      "location_name": "KOTA TUAL",
+      "province_id": "81",
+      "province_name": "MALUKU",
+      "file": "8172.json",
+      "records": 365,
+      "bytes": 68248,
+      "sha256": "2a34227063e5f1668eabea332bde5a7b1737182189b277498de000ce2f59a2ec"
+    },
+    {
+      "location_id": "8201",
+      "location_name": "KABUPATEN HALMAHERA BARAT",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8201.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "910ee69af4439076ac8e2de28082347a874833c3b0e6a793d819bb07c46640be"
+    },
+    {
+      "location_id": "8202",
+      "location_name": "KABUPATEN HALMAHERA TENGAH",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8202.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "b11c61b4f2d87254a272bc6e031f88d44c79c4a5233b950425c17b15a659e512"
+    },
+    {
+      "location_id": "8203",
+      "location_name": "KABUPATEN HALMAHERA UTARA",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8203.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "24fd6f191b8f3337afee93aaf0d895ce199c4dc55a0f3c828090f9c107af8334"
+    },
+    {
+      "location_id": "8204",
+      "location_name": "KABUPATEN HALMAHERA SELATAN",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8204.json",
+      "records": 365,
+      "bytes": 68275,
+      "sha256": "5e0a3d5127fd1e9543c62589e7e40ac4964dc8af30d11d22ac9b3f554c01d47e"
+    },
+    {
+      "location_id": "8205",
+      "location_name": "KABUPATEN KEPULAUAN SULA",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8205.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "18437470f20922d1c517aecab179d934759f2fc736683beddf6adf18ce9ae96f"
+    },
+    {
+      "location_id": "8206",
+      "location_name": "KABUPATEN HALMAHERA TIMUR",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8206.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "9783c2c4c5e613fefacda33dc4902cf4e0b6330a263a0172beab4f8cb1ae4135"
+    },
+    {
+      "location_id": "8207",
+      "location_name": "KABUPATEN PULAU MOROTAI",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8207.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "4ff38f827152c628703144f989d0dbd29b9d5c776bf2f1ddee6cf946dcf5d991"
+    },
+    {
+      "location_id": "8208",
+      "location_name": "KABUPATEN PULAU TALIABU",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8208.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "ba7e36c7d02aa515219a485250df6104432eaa38ec12a1b8123b45e84ad6cbd1"
+    },
+    {
+      "location_id": "8271",
+      "location_name": "KOTA TERNATE",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8271.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "f7b398fbfc20610f8a1204e8d006c1b5198674d7a7b7c0323c365d4d204f7ff6"
+    },
+    {
+      "location_id": "8272",
+      "location_name": "KOTA TIDORE KEPULAUAN",
+      "province_id": "82",
+      "province_name": "MALUKU UTARA",
+      "file": "8272.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "05e36a59687cee1764c8d0634b4448221bccb3abd136357d2a98f63f94607049"
+    },
+    {
+      "location_id": "9103",
+      "location_name": "KABUPATEN JAYAPURA",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9103.json",
+      "records": 365,
+      "bytes": 68259,
+      "sha256": "6b995a1052f8e12f6c1e2d380997394d74093099a8bdb322c4a0ee27d1f6e54e"
+    },
+    {
+      "location_id": "9105",
+      "location_name": "KABUPATEN KEPULAUAN YAPEN",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9105.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "c17412cecdf7f158cf90285de24f47e243119bbf67d9e323d692c2c008f8b0af"
+    },
+    {
+      "location_id": "9106",
+      "location_name": "KABUPATEN BIAK NUMFOR",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9106.json",
+      "records": 365,
+      "bytes": 68262,
+      "sha256": "855054d1ab0399a847ec8041c745ee5451076bbbd91e53d606198a15ff7f2051"
+    },
+    {
+      "location_id": "9110",
+      "location_name": "KABUPATEN SARMI",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9110.json",
+      "records": 365,
+      "bytes": 68256,
+      "sha256": "6cadf1ec05695bf65ec7304148db2720cd78e79523c9da2666211d6847d958cb"
+    },
+    {
+      "location_id": "9111",
+      "location_name": "KABUPATEN KEEROM",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9111.json",
+      "records": 365,
+      "bytes": 68257,
+      "sha256": "698cf5b96cd44d8464ab5095f493ce069466b764c45795d83a9b061393aa9a19"
+    },
+    {
+      "location_id": "9115",
+      "location_name": "KABUPATEN WAROPEN",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9115.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "b9ae3ddae1cb3ce5ad0c5f27aa371359f175cd8789197dbbfb42b9f465318512"
+    },
+    {
+      "location_id": "9119",
+      "location_name": "KABUPATEN SUPIORI",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9119.json",
+      "records": 365,
+      "bytes": 68258,
+      "sha256": "58176b254eab63f9a16bf33b3add5fa8cad735787c0af6bafe1419ff49dc2c78"
+    },
+    {
+      "location_id": "9120",
+      "location_name": "KABUPATEN MAMBERAMO RAYA",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9120.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "c0b4d5879a8380ed137181da510d3506181d29b9c7bc8ac71eea2db0ac355dd3"
+    },
+    {
+      "location_id": "9171",
+      "location_name": "KOTA JAYAPURA",
+      "province_id": "91",
+      "province_name": "PAPUA",
+      "file": "9171.json",
+      "records": 365,
+      "bytes": 68251,
+      "sha256": "f3776f0329d1df960d8b203f977f4de406cd5a81203380d1d685d5266187f2eb"
+    },
+    {
+      "location_id": "9202",
+      "location_name": "KABUPATEN MANOKWARI",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9202.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "59136130c2dd2386bd89e244988a5747f5cfc3ef3aa50f486c50a549ddee9952"
+    },
+    {
+      "location_id": "9203",
+      "location_name": "KABUPATEN FAK FAK",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9203.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "e5995cb5aeb9364d438b66a3a1b2db49192fbe0772823be460f48da2eb9e3027"
+    },
+    {
+      "location_id": "9206",
+      "location_name": "KABUPATEN TELUK BINTUNI",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9206.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "20e1429e90de6810dbb067ecdabcdb7365fb80cdef9c60dd2c4c46ef3897f77e"
+    },
+    {
+      "location_id": "9207",
+      "location_name": "KABUPATEN TELUK WONDAMA",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9207.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "56ac2e0c8d7f13f286814eb0450db91afffd82f62af2c02024e15ad972829bac"
+    },
+    {
+      "location_id": "9208",
+      "location_name": "KABUPATEN KAIMANA",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9208.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "1818dc033cc49a364dd458e45367c999effb6599c01b821602f095e4c74d1900"
+    },
+    {
+      "location_id": "9211",
+      "location_name": "KABUPATEN MANOKWARI SELATAN",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9211.json",
+      "records": 365,
+      "bytes": 68274,
+      "sha256": "3d82555c5a646841280bb138d5585de3124c549bc27058530b65a9bbc34aad47"
+    },
+    {
+      "location_id": "9212",
+      "location_name": "KABUPATEN PEGUNUNGAN ARFAK",
+      "province_id": "92",
+      "province_name": "PAPUA BARAT",
+      "file": "9212.json",
+      "records": 365,
+      "bytes": 68273,
+      "sha256": "79049c57f763ee73f34f948c7bb3d133c607c4a0a72a77260459f48bbd17699f"
+    },
+    {
+      "location_id": "9301",
+      "location_name": "KABUPATEN MERAUKE",
+      "province_id": "93",
+      "province_name": "PAPUA SELATAN",
+      "file": "9301.json",
+      "records": 365,
+      "bytes": 68266,
+      "sha256": "305242f3ef91c21d5b9389c68aeee2ab04508489e84602b9d7877289cbf7d3fe"
+    },
+    {
+      "location_id": "9302",
+      "location_name": "KABUPATEN BOVEN DIGOEL",
+      "province_id": "93",
+      "province_name": "PAPUA SELATAN",
+      "file": "9302.json",
+      "records": 365,
+      "bytes": 68271,
+      "sha256": "af01781c149babc3d15d33059ac696f4c45e1bc28c97d823c989e47467584ac8"
+    },
+    {
+      "location_id": "9303",
+      "location_name": "KABUPATEN MAPPI",
+      "province_id": "93",
+      "province_name": "PAPUA SELATAN",
+      "file": "9303.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "8bff04d4f008b9f0fa81d8a11d67efad039a27a04f952c817672d9adb90ae306"
+    },
+    {
+      "location_id": "9304",
+      "location_name": "KABUPATEN ASMAT",
+      "province_id": "93",
+      "province_name": "PAPUA SELATAN",
+      "file": "9304.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "50c290d80ffd21764163f09fe623aca5fbfe51b8e526318a722cfca0f71ae947"
+    },
+    {
+      "location_id": "9401",
+      "location_name": "KABUPATEN NABIRE",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9401.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "603a9ef2aa47de98c9c62a0926fe9685331003d71f4f12f6291416de4e4bb7a9"
+    },
+    {
+      "location_id": "9402",
+      "location_name": "KABUPATEN PUNCAK JAYA",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9402.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "3a60f0040e60cabb5fcceb9a260cf11f7e5b94afc5a2511ffd1668ad2c27988c"
+    },
+    {
+      "location_id": "9403",
+      "location_name": "KABUPATEN PANIAI",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9403.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "ad0d3667743a0272cdc3b43a040f2424711392d538351f028dac34d294cb035e"
+    },
+    {
+      "location_id": "9404",
+      "location_name": "KABUPATEN MIMIKA",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9404.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "14510bd5917682ecde064d0d563f37a17658559acec4357cd7c5d18545201bf2"
+    },
+    {
+      "location_id": "9405",
+      "location_name": "KABUPATEN PUNCAK",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9405.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "f9ebe3f66aeb08af4ba82b8f28bae7c211d8fa2fb800fbc16633186c4b805063"
+    },
+    {
+      "location_id": "9406",
+      "location_name": "KABUPATEN DOGIYAI",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9406.json",
+      "records": 365,
+      "bytes": 68265,
+      "sha256": "367264b9e420e8b6d0d09f5af1236c4951bacce6f6798f779f8dcea82dcec8e1"
+    },
+    {
+      "location_id": "9407",
+      "location_name": "KABUPATEN INTAN JAYA",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9407.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "e6ef6ab6d5fc3b3bd476a7c1379c2962907d2d4bcd257c31c6fbe1bfd10e29f0"
+    },
+    {
+      "location_id": "9408",
+      "location_name": "KABUPATEN DEIYAI",
+      "province_id": "94",
+      "province_name": "PAPUA TENGAH",
+      "file": "9408.json",
+      "records": 365,
+      "bytes": 68264,
+      "sha256": "4692b66f3ade9019785c964fe1599969fbb82430d274336d1f75ea4428e66785"
+    },
+    {
+      "location_id": "9501",
+      "location_name": "KABUPATEN JAYAWIJAYA",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9501.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "9b8dea0f2476b6094a4ea97cab8d9e3dc1146a968e7b0d8293d012fd460e2966"
+    },
+    {
+      "location_id": "9502",
+      "location_name": "KABUPATEN PEGUNUNGAN BINTANG",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9502.json",
+      "records": 365,
+      "bytes": 68280,
+      "sha256": "68e050fde58b98a52e3a2f2f97fd52362e1c805e61b010dad9c5a758452f5332"
+    },
+    {
+      "location_id": "9503",
+      "location_name": "KABUPATEN YAHUKIMO",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9503.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "ef6c2816ffb0955f668554d73bda2bcfce27d52398275cc9f0b240398863c6a2"
+    },
+    {
+      "location_id": "9504",
+      "location_name": "KABUPATEN TOLIKARA",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9504.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "0a07364fa9e6ca07d6de2658d8b1a5870eea369d9cd443a63a2d822c9ffd1802"
+    },
+    {
+      "location_id": "9505",
+      "location_name": "KABUPATEN MAMBERAMO TENGAH",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9505.json",
+      "records": 365,
+      "bytes": 68278,
+      "sha256": "c92d1739679a864f2d4fa171a7d2a9282390908a20fc7c98f341349aba7b3ce4"
+    },
+    {
+      "location_id": "9506",
+      "location_name": "KABUPATEN YALIMO",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9506.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "f127a0a257fda51212de14bea415d82c98fd5972bc979b01adb7cb2589cd4e80"
+    },
+    {
+      "location_id": "9507",
+      "location_name": "KABUPATEN LANNY JAYA",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9507.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "fe634b577982f57bd49ca6b86a4bc8999e4a0b967fe890f1752085d2480b2a4a"
+    },
+    {
+      "location_id": "9508",
+      "location_name": "KABUPATEN NDUGA",
+      "province_id": "95",
+      "province_name": "PAPUA PEGUNUNGAN",
+      "file": "9508.json",
+      "records": 365,
+      "bytes": 68267,
+      "sha256": "eaf57a10abe97c49b0d108cbc81d017a066ee2d0b6f46328755875167bb3e1e4"
+    },
+    {
+      "location_id": "9601",
+      "location_name": "KABUPATEN SORONG",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9601.json",
+      "records": 365,
+      "bytes": 68268,
+      "sha256": "19051f684887f89f848c1eb630e6ea19070f1c5efd8b4c07213aa55760886ad7"
+    },
+    {
+      "location_id": "9602",
+      "location_name": "KABUPATEN SORONG SELATAN",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9602.json",
+      "records": 365,
+      "bytes": 68276,
+      "sha256": "86a8cd4603ee75b6e0b1255b3d3cb61cad7b4e37fbb8af84ddb693cccedaf48f"
+    },
+    {
+      "location_id": "9603",
+      "location_name": "KABUPATEN RAJA AMPAT",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9603.json",
+      "records": 365,
+      "bytes": 68272,
+      "sha256": "5edf0dc74691ece6a33e571907bbfff6242efe6a1363a0c5bc84c722d3849f68"
+    },
+    {
+      "location_id": "9604",
+      "location_name": "KABUPATEN TAMBRAUW",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9604.json",
+      "records": 365,
+      "bytes": 68270,
+      "sha256": "0ddbf1ab86e6a5d058bf2d92f51ae0d88dab49957655ba53fbbfc9e23c5c34f5"
+    },
+    {
+      "location_id": "9605",
+      "location_name": "KABUPATEN MAYBRAT",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9605.json",
+      "records": 365,
+      "bytes": 68269,
+      "sha256": "d6c742987a5e5cbe27a738d83d40e32f00c73934cca90aca03d12ea249cdbfe5"
+    },
+    {
+      "location_id": "9671",
+      "location_name": "KOTA SORONG",
+      "province_id": "96",
+      "province_name": "PAPUA BARAT DAYA",
+      "file": "9671.json",
+      "records": 365,
+      "bytes": 68260,
+      "sha256": "4f4279dd7016c17efb6b44b2c2c2c1cb4a49e729b4234a7649ecabc95a517031"
+    }
+  ]
+}
