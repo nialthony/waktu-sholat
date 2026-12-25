@@ -232,7 +232,7 @@ footer .mega span{color:var(--amber)}
       <div class="split">
         <h2>Hari ini</h2>
         <p id="todayCap">Delapan waktu dalam sehari, dari Imsak sampai Isya.
-           Yang berikutnya menyala biru.</p>
+           Yang berikutnya menyala hijau emerald.</p>
       </div>
       <div class="pills" id="pills"></div>
       <div class="day-progress" aria-hidden="true">
@@ -255,7 +255,7 @@ footer .mega span{color:var(--amber)}
     <div class="wrap">
       <div class="split">
         <h2>Sebulan<br>penuh</h2>
-        <p id="monthCap">Tabel lengkap satu bulan untuk lokasimu. Hari yang dipilih menyala kuning.</p>
+        <p id="monthCap">Tabel lengkap satu bulan untuk lokasimu. Hari yang dipilih menyala emas.</p>
       </div>
       <div class="month-controls" id="monthChips" role="group" aria-label="Pilih bulan"></div>
       <div class="table-card">
@@ -445,7 +445,7 @@ function renderToday() {
     : "subuh";
   $("todayCap").textContent =
     `${s.day_id}, ${Number(state.date.slice(8))} ${MONTHS[Number(state.date.slice(5,7))-1]} 2027 — ` +
-    `delapan waktu dalam sehari. Yang berikutnya menyala biru.`;
+    `delapan waktu dalam sehari. Yang berikutnya menyala hijau emerald.`;
   $("pills").innerHTML = PRAYERS.map(([key, name, note]) => {
     const passed = isToday && toMinutes(s[key]) <= now.minutes;
     const isNext = key === nextKey;
