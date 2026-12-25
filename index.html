@@ -8,10 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>
 :root{
-  --navy:#212445; --amber:#FFA802; --sky:#00A9FF; --pink:#FF73A5;
-  --pale:#E7ECF0; --white:#FDFEFD; --track:#D3DBE1;
+  --navy:#0A3527; --amber:#D4A72C; --sky:#1FA37A; --pink:#E9DCC0;
+  --pale:#EDF2EA; --white:#FFFDF4; --track:#CBD8CC;
   --max:1224px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -325,8 +327,8 @@ footer .mega span{color:var(--amber)}
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">Bisa pakai lokasi otomatis?<span class="plus">+</span></button>
-          <p class="faq-a">Bisa, tombol “Lokasi saya” memakai GPS browser lalu mencocokkan
-            kota/kabupaten terdekat dari daftar resmi. Kalau gagal, pilih manual saja.</p>
+          <p class="faq-a">Bisa, tombol “Lokasi saya” memakai GPS browser lalu mencari
+            kota/kabupaten terdekat dari koordinat resmi Kemenag. Kalau gagal, pilih manual saja.</p>
         </div>
       </div>
     </div>
@@ -380,15 +382,15 @@ function titleCase(s) {
     .replace(/\bDki\b/g,"DKI").replace(/\bDi\b/g,"DI");
 }
 function zoneOf(provinceId) { return ZONES[provinceId] || ["WIB", 7]; }
-// "Now" in the selected location's timezone, as minutes since midnight + date.
-function nowInZone(offsetHours) {
-  const utc = Date.now() + new Date().getTimezoneOffset() * 60000;
-  const local = new Date(utc + offsetHours * 3600000);
+// "Now" comes straight from the visitor's device clock.
+function nowDevice() {
+  const local = new Date();
   return {
     date: `${local.getFullYear()}-${String(local.getMonth()+1).padStart(2,"0")}-${String(local.getDate()).padStart(2,"0")}`,
     minutes: local.getHours() * 60 + local.getMinutes() + local.getSeconds() / 60,
     clock: [local.getHours(), local.getMinutes(), local.getSeconds()]
-      .map(v => String(v).padStart(2,"0")).join(":")
+      .map(v => String(v).padStart(2,"0")).join(":"),
+    zone: Intl.DateTimeFormat().resolvedOptions().timeZone || "device"
   };
 }
 function toMinutes(hhmm) {
@@ -436,7 +438,7 @@ function render() {
 function renderToday() {
   const s = scheduleFor(state.date);
   const zone = zoneOf(state.location.province_id);
-  const now = nowInZone(zone[1]);
+  const now = nowDevice();
   const isToday = state.date === now.date;
   const nextKey = isToday
     ? MAIN.find(k => toMinutes(s[k]) > now.minutes) || null
@@ -488,8 +490,8 @@ function renderMonth() {
 function tick() {
   if (!state.data) return;
   const zone = zoneOf(state.location.province_id);
-  const now = nowInZone(zone[1]);
-  $("clock").textContent = now.clock + " " + zone[0];
+  const now = nowDevice();
+  $("clock").textContent = now.clock + " · jam device (" + now.zone + ")";
   $("footClock").textContent = now.clock;
   $("dayFill").style.width = (now.minutes / 1440 * 100).toFixed(2) + "%";
   const s = scheduleFor(state.date);
@@ -557,31 +559,68 @@ async function init() {
     if (!navigator.geolocation) { $("status").textContent = "GPS tidak tersedia di browser ini."; return; }
     $("status").textContent = "Mencari lokasimu…";
     navigator.geolocation.getCurrentPosition(async pos => {
-      try {
-        const { latitude, longitude } = pos.coords;
-        const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=id`);
-        const j = await r.json();
-        const cityName = (j.city || j.locality || "").toUpperCase();
-        const clean = s => s.replace(/\b(KOTA|KABUPATEN|ADMINISTRASI)\b/g, "").trim();
-        for (const p of state.inventory.provinces) {
-          const hit = p.locations.find(l => clean(l.location_name) === clean(cityName));
-          if (hit) {
-            $("provinceSel").value = p.province_id;
-            fillCities(p.province_id, hit.location_id);
-            await loadLocation(hit.location_id);
-            $("status").textContent = "Lokasi terdeteksi: " + titleCase(hit.location_name);
-            document.getElementById("hari-ini").scrollIntoView({ behavior: "smooth" });
-            return;
-          }
+      const { latitude, longitude } = pos.coords;
+      const rad = d => d * Math.PI / 180;
+      let best = null;
+      for (const prov of state.inventory.provinces) {
+        for (const l of prov.locations) {
+          if (l.lat == null) continue;
+          const dLat = rad(l.lat - latitude), dLng = rad(l.lng - longitude);
+          const a = Math.sin(dLat/2)**2 +
+            Math.cos(rad(latitude)) * Math.cos(rad(l.lat)) * Math.sin(dLng/2)**2;
+          const km = 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+          if (!best || km < best.km) best = { prov, loc: l, km };
         }
-        $("status").textContent = "Kotamu tidak ketemu otomatis, pilih manual ya.";
-      } catch (err) { $("status").textContent = "Gagal deteksi lokasi, pilih manual ya."; }
-    }, () => { $("status").textContent = "Izin lokasi ditolak, pilih manual ya."; },
-    { timeout: 10000 });
+      }
+      if (!best) { $("status").textContent = "Data koordinat tidak tersedia, pilih manual ya."; return; }
+      $("provinceSel").value = best.prov.province_id;
+      fillCities(best.prov.province_id, best.loc.location_id);
+      try {
+        await loadLocation(best.loc.location_id);
+        $("status").textContent =
+          `Lokasi terdekat: ${titleCase(best.loc.location_name)} (±${Math.round(best.km)} km dari GPS kamu)`;
+        document.getElementById("hari-ini").scrollIntoView({ behavior: "smooth" });
+      } catch (err) { $("status").textContent = "Jadwal gagal dimuat: " + err.message; }
+    }, err => {
+      $("status").textContent = err.code === 1
+        ? "Izin lokasi ditolak browser. Cek ikon gembok di address bar, lalu coba lagi."
+        : "GPS belum dapat sinyal. Coba lagi di tempat terbuka, atau pilih manual ya.";
+    }, { timeout: 15000, maximumAge: 60000 });
   });
   setInterval(tick, 1000);
 }
+function animate() {
+  if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from(".hero h1", { y: 90, opacity: 0, duration: 1, ease: "power4.out" });
+  gsap.from(".hero .eyebrow, .next-line, .hero-meta", {
+    y: 34, opacity: 0, duration: .8, stagger: .12, delay: .25, ease: "power3.out" });
+  gsap.to(".hero-tiles .tile", { rotation: 90, duration: 2.4, stagger: .18,
+    ease: "power2.inOut", scrollTrigger: { trigger: ".hero", start: "top top",
+    end: "bottom top", scrub: 1 } });
+  gsap.utils.toArray(".split h2, .statement .mega span, .card, .stat").forEach(el => {
+    gsap.from(el, { y: 56, opacity: 0, duration: .9, ease: "power3.out",
+      scrollTrigger: { trigger: el, start: "top 88%" } });
+  });
+  gsap.from(".pill", { x: -70, opacity: 0, duration: .7, stagger: .08, ease: "power3.out",
+    scrollTrigger: { trigger: "#pills", start: "top 85%" } });
+  gsap.utils.toArray(".statement .mega span").forEach((el, i) => {
+    gsap.to(el, { x: (i % 2 ? 1 : -1) * 26, ease: "none",
+      scrollTrigger: { trigger: ".statement", start: "top bottom",
+      end: "bottom top", scrub: 1 } });
+  });
+  document.querySelectorAll(".stat .num").forEach(el => {
+    const target = Number(el.textContent.replace(/\./g, ""));
+    const obj = { v: 0 };
+    gsap.to(obj, { v: target, duration: 1.6, ease: "power2.out",
+      scrollTrigger: { trigger: el, start: "top 90%" },
+      onUpdate: () => el.textContent =
+        Math.round(obj.v).toLocaleString("id-ID") });
+  });
+}
+
 init();
+window.addEventListener("load", animate);
 </script>
 </body>
 </html>
